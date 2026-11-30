@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-11-30T17:59:14.497817+08:00",
+    "generatedAt": "2026-11-30T18:15:57.475827+08:00",
     "tradingDate": "2026-11-30",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -24,14 +24,14 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source skipped; quote data is unaffected."
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [
@@ -44,19 +44,17 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "10jqka news skipped: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+      "Eastmoney clist failed: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 98.92
+    "runtimeSeconds": 73.16
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 0,
+    "qualifiedBoardCount": 1,
     "monitor": {
-      "emotionScore": 83,
-      "marketGateScore": 3,
+      "emotionScore": 100,
+      "marketGateScore": 5,
       "marketGatePassed": true,
       "hardVeto": false,
       "riskLevel": "NORMAL",
@@ -98,19 +96,45 @@
           }
         }
       },
-      "limitUpCount": 0,
+      "limitUpCount": 35,
       "limitDownCount": 4,
       "bigDownCount": 3,
-      "limitTouchCount": 0,
-      "brokenBoardCount": 0,
-      "brokenBoardRate": 0,
-      "breadthSampleSize": 100,
+      "limitTouchCount": 43,
+      "brokenBoardCount": 8,
+      "brokenBoardRate": 0.186,
+      "breadthSampleSize": 200,
       "breadthMethod": "top-100 plus bottom-100 movers",
-      "topBoardPct": 10.42,
+      "topBoardPct": 7.51,
       "note": "Five-day index trend controls normal closure; a single weak day becomes CAUTION unless emergency stress is reached."
     }
   },
   "boards": [
+    {
+      "code": "BK1592",
+      "name": "通信线缆及配套",
+      "kind": "Industry board",
+      "price": 18004.06,
+      "pct": 7.51,
+      "amount": 26278453946.0,
+      "turnover": 8.03,
+      "open": 16962.02,
+      "preClose": 16745.95,
+      "mainNet": 1226889968.0,
+      "rank": 10,
+      "passed": 4,
+      "qualified": true,
+      "score": 80.1,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Board amount expands at least 1.30x",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 3,
+      "bigUpCount": 11
+    },
     {
       "code": "BK1326",
       "name": "半导体设备",
@@ -118,7 +142,7 @@
       "price": 40061.31,
       "pct": 10.42,
       "amount": 68427052489.0,
-      "turnover": 4.99,
+      "turnover": 5.02,
       "open": 37561.52,
       "preClose": 36281.19,
       "mainNet": 3209578496.0,
@@ -137,56 +161,6 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1152",
-      "name": "高带宽内存",
-      "kind": "Concept board",
-      "price": 2006.69,
-      "pct": 10.25,
-      "amount": 72452366943.0,
-      "turnover": 5.91,
-      "open": 1883.1,
-      "preClose": 1820.17,
-      "mainNet": 4080278528.0,
-      "rank": 3,
-      "passed": 3,
-      "qualified": false,
-      "score": 66.15,
-      "criteria": [
-        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": true,
-      "amountRatio": 1.53,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK0884",
-      "name": "光刻机",
-      "kind": "Concept board",
-      "price": 3974.89,
-      "pct": 8.78,
-      "amount": 62311566263.0,
-      "turnover": 6.11,
-      "open": 3733.26,
-      "preClose": 3653.91,
-      "mainNet": 2884482304.0,
-      "rank": 8,
-      "passed": 3,
-      "qualified": false,
-      "score": 64.4,
-      "criteria": [
-        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": true,
-      "amountRatio": 1.48,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
       "code": "BK1328",
       "name": "集成电路封测",
       "kind": "Industry board",
@@ -197,10 +171,10 @@
       "open": 7077.6,
       "preClose": 6955.84,
       "mainNet": 710076928.0,
-      "rank": 9,
+      "rank": 5,
       "passed": 3,
       "qualified": false,
-      "score": 64.05,
+      "score": 65.45,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive",
@@ -208,123 +182,6 @@
       ],
       "continuous": true,
       "amountRatio": 1.49,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1408",
-      "name": "机器人",
-      "kind": "Industry board",
-      "price": 9016.07,
-      "pct": 9.89,
-      "amount": 20716335413.0,
-      "turnover": 5.76,
-      "open": 8199.25,
-      "preClose": 8204.37,
-      "mainNet": 1012356256.0,
-      "rank": 4,
-      "passed": 2,
-      "qualified": false,
-      "score": 49.4,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1145",
-      "name": "机器人执行器",
-      "kind": "Concept board",
-      "price": 2003.28,
-      "pct": 9.23,
-      "amount": 36114438230.0,
-      "turnover": 5.3,
-      "open": 1845.52,
-      "preClose": 1834.06,
-      "mainNet": 2613463760.0,
-      "rank": 6,
-      "passed": 2,
-      "qualified": false,
-      "score": 48.7,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1630",
-      "name": "昨日首板",
-      "kind": "Concept board",
-      "price": 13735.75,
-      "pct": 8.81,
-      "amount": 573325058110.0,
-      "turnover": 32.12,
-      "open": 13085.98,
-      "preClose": 12623.71,
-      "mainNet": 19958013952.0,
-      "rank": 7,
-      "passed": 2,
-      "qualified": false,
-      "score": 48.35,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": 5.64,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1050",
-      "name": "昨日涨停_含一字",
-      "kind": "Concept board",
-      "price": 364.18,
-      "pct": 8.66,
-      "amount": 607313297788.0,
-      "turnover": 27.65,
-      "open": 347.57,
-      "preClose": 335.16,
-      "mainNet": 20144308224.0,
-      "rank": 10,
-      "passed": 2,
-      "qualified": false,
-      "score": 47.3,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": 4.41,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK0815",
-      "name": "昨日涨停",
-      "kind": "Concept board",
-      "price": 395.07,
-      "pct": 8.64,
-      "amount": 606728647842.0,
-      "turnover": 32.72,
-      "open": 376.79,
-      "preClose": 363.65,
-      "mainNet": 19950788608.0,
-      "rank": 11,
-      "passed": 2,
-      "qualified": false,
-      "score": 37,
-      "criteria": [
-        "Board is near the top of today's movers"
-      ],
       "limitUpCount": 0,
       "bigUpCount": 0
     },
@@ -339,6 +196,125 @@
       "open": 9697.16,
       "preClose": 9472.48,
       "mainNet": 1394106368.0,
+      "rank": 6,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.1,
+      "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": true,
+      "amountRatio": 1.52,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1036",
+      "name": "半导体",
+      "kind": "Industry board",
+      "price": 2245.42,
+      "pct": 7.6,
+      "amount": 381122317141.0,
+      "turnover": 6.03,
+      "open": 2122.68,
+      "preClose": 2086.73,
+      "mainNet": 12746649600.0,
+      "rank": 8,
+      "passed": 3,
+      "qualified": false,
+      "score": 64.4,
+      "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": true,
+      "amountRatio": 1.37,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1408",
+      "name": "机器人",
+      "kind": "Industry board",
+      "price": 9016.07,
+      "pct": 9.89,
+      "amount": 20716335413.0,
+      "turnover": 5.76,
+      "open": 8199.25,
+      "preClose": 8204.37,
+      "mainNet": 1012356256.0,
+      "rank": 3,
+      "passed": 2,
+      "qualified": false,
+      "score": 49.75,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1327",
+      "name": "分立器件",
+      "kind": "Industry board",
+      "price": 11776.87,
+      "pct": 7.57,
+      "amount": 25505913613.0,
+      "turnover": 5.49,
+      "open": 11122.99,
+      "preClose": 10947.85,
+      "mainNet": 965777152.0,
+      "rank": 9,
+      "passed": 2,
+      "qualified": false,
+      "score": 47.65,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1334",
+      "name": "光学元件",
+      "kind": "Industry board",
+      "price": 13055.59,
+      "pct": 7.45,
+      "amount": 20676235918.0,
+      "turnover": 4.87,
+      "open": 12282.87,
+      "preClose": 12149.86,
+      "mainNet": 879639952.0,
+      "rank": 11,
+      "passed": 2,
+      "qualified": false,
+      "score": 37,
+      "criteria": [
+        "Board is near the top of today's movers"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1237",
+      "name": "自动化设备",
+      "kind": "Industry board",
+      "price": 9487.57,
+      "pct": 7.37,
+      "amount": 58742013066.0,
+      "turnover": 4.54,
+      "open": 8877.28,
+      "preClose": 8836.36,
+      "mainNet": 2281042176.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -368,7 +344,7 @@
         "[SectorGate] Tail rank remains top-15 positive"
       ],
       "continuous": false,
-      "amountRatio": 1.24,
+      "amountRatio": null,
       "limitUpCount": 0,
       "bigUpCount": 0
     },
@@ -383,10 +359,33 @@
       "open": 1587.66,
       "preClose": 1569.0,
       "mainNet": 234010992.0,
-      "rank": 5,
+      "rank": 4,
       "passed": 1,
       "qualified": false,
-      "score": 32.65,
+      "score": 33.0,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1296",
+      "name": "视频媒体",
+      "kind": "Industry board",
+      "price": 1588.05,
+      "pct": 8.06,
+      "amount": 4443273025.0,
+      "turnover": 14.01,
+      "open": 1406.77,
+      "preClose": 1469.61,
+      "mainNet": 176091568.0,
+      "rank": 7,
+      "passed": 1,
+      "qualified": false,
+      "score": 31.95,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive"
       ],
@@ -399,39 +398,51 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "国常会定调资本市场 罕见多个“破例” 券商最新解读",
+      "url": "https://finance.eastmoney.com/a/202611303942582228.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "连板股追踪丨A股今日共235只个股涨停 天圣制药5连板一图速览今日连板股&gt;&gt;  46分钟前",
-      "url": "https://www.yicai.com/news/103460244.html",
+      "source": "Eastmoney News",
+      "title": "创业板指涨4.02% 科创50指数涨5.63% 超230只股涨停",
+      "url": "https://finance.eastmoney.com/a/202611303942804719.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "不只是消费市场，外资品牌需要重算中国账跨国企业面对的不只是消费增速的变化，还有本土竞争者的成长，以及中国在设计、研发和供应链方面不断积累的能力。  1小时前",
-      "url": "https://www.yicai.com/news/103459998.html",
+      "source": "Eastmoney News",
+      "title": "暴增330%！今年全球存储芯片市场料逼近1万亿美元 融资客上周逆势押注这6股(名单)",
+      "url": "https://finance.eastmoney.com/a/202611303942656758.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "收盘｜上证指数涨1.89% 半导体设备板块走强沪深两市成交额2.35万亿，较上一个交易日放量3298亿。  2小时前",
-      "url": "https://www.yicai.com/news/103459964.html",
+      "source": "Eastmoney News",
+      "title": "特斯拉出手收购机床制造商！工业母机概念活跃 多股获资金抢筹(名单)",
+      "url": "https://finance.eastmoney.com/a/202611303942680923.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "A股半天成交近1.5万亿元，市场期待跨年行情｜市场观察“国家队”托底稳定市场预期。  3小时前",
-      "url": "https://www.yicai.com/news/103459775.html",
+      "source": "Eastmoney News",
+      "title": "黄仁勋本周国会作证，股债市场密切关注AI交易前景并定价风险",
+      "url": "https://finance.eastmoney.com/a/202611303942895043.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "比司机便宜一半，无人物流车还是不赚钱市场快速扩容的背景下，市场竞争也异常激烈。  4小时前",
-      "url": "https://www.yicai.com/news/103459749.html",
+      "source": "Eastmoney News",
+      "title": "11月收官日A股放量上攻 后市如何走？券商喊出“跨年行情”",
+      "url": "https://finance.eastmoney.com/a/202611303942873385.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
       "time": ""
     }
   ]
