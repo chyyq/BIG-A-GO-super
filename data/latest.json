@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-01T03:35:48.965959+08:00",
+    "generatedAt": "2026-12-01T03:39:42.862513+08:00",
     "tradingDate": "2026-12-01",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 28.68
+    "runtimeSeconds": 41.58
   },
   "market": {
     "recommendationCount": 0,
@@ -403,21 +403,51 @@
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "国常会定调资本市场 罕见多个“破例” 券商最新解读",
+      "url": "https://finance.eastmoney.com/a/202611303942582228.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "创业板指涨4.02% 科创50指数涨5.63% 超230只股涨停",
+      "url": "https://finance.eastmoney.com/a/202611303942804719.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "以三重之稳托举中长期资金入市",
+      "url": "https://finance.eastmoney.com/a/202612013943334428.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "海外资金持续进场 港股蓄力修复行情",
+      "url": "https://finance.eastmoney.com/a/202612013943330539.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "美股三大指数集体上涨 纳指涨超1% 存储板块走强",
+      "url": "https://finance.eastmoney.com/a/202611303943215634.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "晓数点｜一图速览11月A股月报四大指数11月均累计上涨，卡莱特问鼎月度最牛股，寒武纪股价重回千元，主力抛售比亚迪&gt;&gt;  昨天 22:16",
-      "url": "https://www.yicai.com/news/103460924.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "A股国产算力链狂飙，百万级缺口待国产芯填补“海外算力链”并非不强，但上涨节奏明显滞后。  昨天 21:29",
-      "url": "https://www.yicai.com/news/103460847.html",
       "time": ""
     }
   ]
