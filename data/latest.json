@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-01T01:29:06.096745+08:00",
+    "generatedAt": "2026-12-01T02:58:24.948260+08:00",
     "tradingDate": "2026-12-01",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 39.48
+    "runtimeSeconds": 34.55
   },
   "market": {
     "recommendationCount": 0,
@@ -236,7 +236,7 @@
       "price": 13735.75,
       "pct": 8.81,
       "amount": 573325058110.0,
-      "turnover": 32.12,
+      "turnover": 6.36,
       "open": 13085.98,
       "preClose": 12623.71,
       "mainNet": 19958013952.0,
@@ -314,7 +314,7 @@
       "price": 364.18,
       "pct": 8.66,
       "amount": 607313297788.0,
-      "turnover": 27.65,
+      "turnover": 7.21,
       "open": 347.57,
       "preClose": 335.16,
       "mainNet": 20144308224.0,
@@ -364,7 +364,7 @@
       "price": 395.07,
       "pct": 8.64,
       "amount": 606728647842.0,
-      "turnover": 32.72,
+      "turnover": 7.3,
       "open": 376.79,
       "preClose": 363.65,
       "mainNet": 19950788608.0,
@@ -416,19 +416,19 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "暴增330%！今年全球存储芯片市场料逼近1万亿美元 融资客上周逆势押注这6股(名单)",
-      "url": "https://finance.eastmoney.com/a/202611303942656758.html",
+      "title": "以三重之稳托举中长期资金入市",
+      "url": "https://finance.eastmoney.com/a/202612013943334428.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "华泰证券张峻栋：11月制造业景气边际改善 政策传导初步显现",
-      "url": "https://finance.eastmoney.com/a/202611303943235675.html",
+      "title": "海外资金持续进场 港股蓄力修复行情",
+      "url": "https://finance.eastmoney.com/a/202612013943330539.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "美股三大指数涨跌不一 存储板块走强",
+      "title": "美股三大指数集体上涨 纳指涨超1% 存储板块走强",
       "url": "https://finance.eastmoney.com/a/202611303943215634.html",
       "time": ""
     },
