@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-11-30T18:25:37.346990+08:00",
+    "generatedAt": "2026-11-30T18:30:54.153332+08:00",
     "tradingDate": "2026-11-30",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,7 +12,7 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
+        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1295%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
         "note": "OK"
       },
       {
@@ -47,13 +47,12 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 84.95
+    "runtimeSeconds": 94.13
   },
   "market": {
     "recommendationCount": 0,
@@ -116,7 +115,7 @@
       "price": 40061.31,
       "pct": 10.42,
       "amount": 68427052489.0,
-      "turnover": 5.02,
+      "turnover": 4.99,
       "open": 37561.52,
       "preClose": 36281.19,
       "mainNet": 3209578496.0,
@@ -343,8 +342,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 2
     },
     {
       "code": "BK1395",
@@ -433,8 +432,8 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "11月收官！A股当月深“V” 9只股翻倍",
-      "url": "https://finance.eastmoney.com/a/202611303942967226.html",
+      "title": "上涨开启！股市“吹哨人”突然发声！A股维稳信号史无前例 指数已见底",
+      "url": "https://finance.eastmoney.com/a/202611303942969292.html",
       "time": ""
     },
     {
