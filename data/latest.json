@@ -1,13 +1,11 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-01T09:27:14.530154+08:00",
+    "generatedAt": "2026-12-01T14:22:25.734915+08:00",
     "tradingDate": "2026-12-01",
-    "mode": "fast-snapshot",
-    "activeStrategies": [
-      "AM_TOP"
-    ],
-    "noRecommendationReason": "NO_STRICT_MATCH",
+    "mode": "overnight-reset",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
