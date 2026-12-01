@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-02T01:31:14.440457+08:00",
+    "generatedAt": "2026-12-02T01:51:08.970998+08:00",
     "tradingDate": "2026-12-02",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 33.95
+    "runtimeSeconds": 31.84
   },
   "market": {
     "recommendationCount": 0,
@@ -233,7 +233,7 @@
       "price": 1084.89,
       "pct": 7.77,
       "amount": 634454639.0,
-      "turnover": 5.45,
+      "turnover": 9.09,
       "open": 1021.81,
       "preClose": 1006.67,
       "mainNet": -4550281.0,
