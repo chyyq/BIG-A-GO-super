@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-03T16:06:40.145002+08:00",
+    "generatedAt": "2026-12-03T16:18:49.448672+08:00",
     "tradingDate": "2026-12-03",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,7 +12,7 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1427%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
         "note": "OK"
       },
       {
@@ -46,12 +46,14 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 99.52
+    "runtimeSeconds": 75.32
   },
   "market": {
     "recommendationCount": 0,
@@ -108,103 +110,6 @@
   },
   "boards": [
     {
-      "code": "BK1427",
-      "name": "民爆制品",
-      "kind": "Industry board",
-      "price": 4352.49,
-      "pct": 8.86,
-      "amount": 4962148442.0,
-      "turnover": 3.37,
-      "open": 4210.35,
-      "preClose": 3998.41,
-      "mainNet": 293275808.0,
-      "rank": 1,
-      "passed": 3,
-      "qualified": false,
-      "score": 66.85,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 9,
-      "bigUpCount": 13
-    },
-    {
-      "code": "BK1066",
-      "name": "民爆概念",
-      "kind": "Concept board",
-      "price": 1434.75,
-      "pct": 6.22,
-      "amount": 8563171078.0,
-      "turnover": 1.12,
-      "open": 1397.11,
-      "preClose": 1350.72,
-      "mainNet": 506889648.0,
-      "rank": 3,
-      "passed": 2,
-      "qualified": false,
-      "score": 49.75,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1075",
-      "name": "电子身份证",
-      "kind": "Concept board",
-      "price": 1070.09,
-      "pct": 5.58,
-      "amount": 18214319644.0,
-      "turnover": 7.81,
-      "open": 1009.52,
-      "preClose": 1013.52,
-      "mainNet": 778452512.0,
-      "rank": 4,
-      "passed": 2,
-      "qualified": false,
-      "score": 49.4,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK0949",
-      "name": "氦气概念",
-      "kind": "Concept board",
-      "price": 2553.43,
-      "pct": 5.27,
-      "amount": 15797849372.0,
-      "turnover": 4.27,
-      "open": 2476.46,
-      "preClose": 2425.59,
-      "mainNet": 1617700816.0,
-      "rank": 5,
-      "passed": 2,
-      "qualified": false,
-      "score": 49.05,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
       "code": "BK1448",
       "name": "横向通用软件",
       "kind": "Industry board",
@@ -215,10 +120,10 @@
       "open": 5873.62,
       "preClose": 5929.75,
       "mainNet": 410988368.0,
-      "rank": 7,
+      "rank": 4,
       "passed": 2,
       "qualified": false,
-      "score": 48.35,
+      "score": 49.4,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive"
@@ -229,64 +134,40 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK0981",
-      "name": "工业气体",
-      "kind": "Concept board",
-      "price": 2326.14,
-      "pct": 4.7,
-      "amount": 26628650642.0,
-      "turnover": 2.86,
-      "open": 2267.09,
-      "preClose": 2221.82,
-      "mainNet": 2198627024.0,
-      "rank": 8,
-      "passed": 2,
-      "qualified": false,
-      "score": 48.0,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK0710",
-      "name": "量子科技",
-      "kind": "Concept board",
-      "price": 2951.39,
-      "pct": 4.62,
-      "amount": 73982484771.0,
-      "turnover": 1.52,
-      "open": 2809.4,
-      "preClose": 2821.03,
-      "mainNet": 1473094656.0,
-      "rank": 10,
-      "passed": 2,
-      "qualified": false,
-      "score": 47.3,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1616",
-      "name": "白银",
+      "code": "BK1019",
+      "name": "化学原料",
       "kind": "Industry board",
-      "price": 3734.47,
-      "pct": 4.42,
-      "amount": 4540412301.0,
-      "turnover": 6.05,
-      "open": 3626.83,
-      "preClose": 3576.51,
-      "mainNet": 333897120.0,
+      "price": 914.18,
+      "pct": 3.46,
+      "amount": 15586387404.0,
+      "turnover": 2.09,
+      "open": 894.97,
+      "preClose": 883.58,
+      "mainNet": 590784624.0,
+      "rank": 9,
+      "passed": 2,
+      "qualified": false,
+      "score": 47.65,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1360",
+      "name": "金融信息服务",
+      "kind": "Industry board",
+      "price": 3804.51,
+      "pct": 3.22,
+      "amount": 1609591676.0,
+      "turnover": 5.35,
+      "open": 3658.0,
+      "preClose": 3685.78,
+      "mainNet": 41724979.0,
       "rank": 11,
       "passed": 2,
       "qualified": false,
@@ -298,16 +179,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1012",
-      "name": "PVDF概念",
-      "kind": "Concept board",
-      "price": 1118.16,
-      "pct": 4.37,
-      "amount": 10115864225.0,
-      "turnover": 2.96,
-      "open": 1087.59,
-      "preClose": 1071.33,
-      "mainNet": 970340736.0,
+      "code": "BK1426",
+      "name": "聚氨酯",
+      "kind": "Industry board",
+      "price": 2850.78,
+      "pct": 3.21,
+      "amount": 3599986333.0,
+      "turnover": 4.78,
+      "open": 2797.72,
+      "preClose": 2762.01,
+      "mainNet": -149259824.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -315,6 +196,29 @@
       "criteria": [
         "Board is near the top of today's movers"
       ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1427",
+      "name": "民爆制品",
+      "kind": "Industry board",
+      "price": 4352.49,
+      "pct": 8.86,
+      "amount": 4962148442.0,
+      "turnover": 3.37,
+      "open": 4210.35,
+      "preClose": 3998.41,
+      "mainNet": 293275808.0,
+      "rank": 1,
+      "passed": 1,
+      "qualified": false,
+      "score": 34.05,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
       "limitUpCount": 0,
       "bigUpCount": 0
     },
@@ -352,10 +256,10 @@
       "open": 2883.58,
       "preClose": 2816.6,
       "mainNet": 55021019.0,
-      "rank": 6,
+      "rank": 3,
       "passed": 1,
       "qualified": false,
-      "score": 32.3,
+      "score": 33.35,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive"
       ],
@@ -375,10 +279,102 @@
       "open": 1773.25,
       "preClose": 1756.74,
       "mainNet": 82746113.0,
-      "rank": 9,
+      "rank": 5,
       "passed": 1,
       "qualified": false,
-      "score": 31.25,
+      "score": 32.65,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1616",
+      "name": "白银",
+      "kind": "Industry board",
+      "price": 3734.47,
+      "pct": 4.42,
+      "amount": 4540412301.0,
+      "turnover": 6.05,
+      "open": 3626.83,
+      "preClose": 3576.51,
+      "mainNet": 333897120.0,
+      "rank": 6,
+      "passed": 1,
+      "qualified": false,
+      "score": 32.3,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1421",
+      "name": "钛白粉",
+      "kind": "Industry board",
+      "price": 1568.4,
+      "pct": 3.83,
+      "amount": 930335995.0,
+      "turnover": 2.63,
+      "open": 1525.33,
+      "preClose": 1510.59,
+      "mainNet": 35085268.0,
+      "rank": 7,
+      "passed": 1,
+      "qualified": false,
+      "score": 31.95,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1422",
+      "name": "无机盐",
+      "kind": "Industry board",
+      "price": 2439.26,
+      "pct": 3.47,
+      "amount": 3859375988.0,
+      "turnover": 3.28,
+      "open": 2370.77,
+      "preClose": 2357.57,
+      "mainNet": 220487406.0,
+      "rank": 8,
+      "passed": 1,
+      "qualified": false,
+      "score": 31.6,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1419",
+      "name": "煤化工",
+      "kind": "Industry board",
+      "price": 1722.98,
+      "pct": 3.27,
+      "amount": 3375621388.0,
+      "turnover": 1.98,
+      "open": 1691.73,
+      "preClose": 1668.43,
+      "mainNet": 212862252.0,
+      "rank": 10,
+      "passed": 1,
+      "qualified": false,
+      "score": 30.9,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive"
       ],
@@ -398,13 +394,13 @@
     },
     {
       "source": "Yicai",
-      "title": "连板股追踪丨A股今日共92只个股涨停 常山北明6连板网络安全板块格尔软件、山石网科2连板。一图速览今日连板股&gt;&gt;  33分钟前",
+      "title": "连板股追踪丨A股今日共92只个股涨停 常山北明6连板网络安全板块格尔软件、山石网科2连板。一图速览今日连板股&gt;&gt;  45分钟前",
       "url": "https://www.yicai.com/news/103466401.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "收盘｜沪指跌0.1% 化工股爆发沪深两市成交额1.63万亿，较上一个交易日缩量1900亿。  39分钟前",
+      "title": "收盘｜沪指跌0.1% 化工股爆发沪深两市成交额1.63万亿，较上一个交易日缩量1900亿。  50分钟前",
       "url": "https://www.yicai.com/news/103466365.html",
       "time": ""
     },
@@ -416,7 +412,7 @@
     },
     {
       "source": "Yicai",
-      "title": "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息低招聘、低解雇的劳动力市场几乎没有改善。  7小时前",
+      "title": "美国11月“小非农”放缓至7.6万，花旗预测美联储将连续加息低招聘、低解雇的劳动力市场几乎没有改善。  8小时前",
       "url": "https://www.yicai.com/news/103465316.html",
       "time": ""
     }
