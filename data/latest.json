@@ -1,19 +1,21 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-04T10:30:05.057428+08:00",
+    "generatedAt": "2026-12-04T14:15:44.011412+08:00",
     "tradingDate": "2026-12-04",
     "mode": "fast-snapshot",
-    "activeStrategies": [],
-    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
-    "recommendationGeneratedAt": null,
+    "activeStrategies": [
+      "TAIL_MAIN"
+    ],
+    "noRecommendationReason": "NO_STRICT_MATCH",
+    "recommendationGeneratedAt": "2026-12-04T14:15:44.011412+08:00",
     "recommendationsRetained": false,
     "sourceHealth": [
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1261%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
-        "note": "OK"
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.000062&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=16",
+        "note": "Quote snapshot and daily K-line history OK"
       },
       {
         "name": "Eastmoney News",
@@ -41,24 +43,19 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: <urlopen error _ssl.c:1001: The handshake operation timed out>",
-      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
+      "Eastmoney daily K skipped for 000536: Remote end closed connection without response",
+      "Eastmoney daily K skipped for 600198: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 170.42
+    "runtimeSeconds": 66.63
   },
   "market": {
     "recommendationCount": 0,
-    "watchOnlyCount": 0,
-    "qualifiedBoardCount": 0,
+    "watchOnlyCount": 1,
+    "qualifiedBoardCount": 1,
     "monitor": {
-      "emotionScore": 50,
-      "marketGateScore": 0,
+      "emotionScore": 54,
+      "marketGateScore": 1,
       "marketGatePassed": true,
       "hardVeto": false,
       "riskLevel": "CAUTION",
@@ -96,8 +93,7 @@
             "ma5Rising": true,
             "closeAboveMa5": true
           }
-        },
-        "cached": true
+        }
       },
       "limitUpCount": null,
       "limitDownCount": null,
@@ -107,16 +103,90 @@
   },
   "boards": [
     {
-      "code": "BK1331",
-      "name": "数字芯片设计",
+      "code": "BK1051",
+      "name": "昨日连板_含一字",
+      "kind": "Concept board",
+      "price": 309.68,
+      "pct": 1.52,
+      "amount": 27470609322.0,
+      "turnover": 16.58,
+      "open": 309.26,
+      "preClose": 305.03,
+      "mainNet": -1132413952.0,
+      "rank": 8,
+      "passed": 4,
+      "qualified": true,
+      "score": 80.8,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Board amount expands at least 1.30x",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": 5.05,
+      "limitUpCount": 4,
+      "bigUpCount": 6
+    },
+    {
+      "code": "BK1575",
+      "name": "白酒Ⅲ",
       "kind": "Industry board",
-      "price": 21123.5,
-      "pct": 2.61,
-      "amount": 62556687073.0,
-      "turnover": 2.92,
-      "open": 21044.11,
-      "preClose": 20586.26,
-      "mainNet": 4861644800.0,
+      "price": 4439.18,
+      "pct": 2.21,
+      "amount": 16138165247.0,
+      "turnover": 1.76,
+      "open": 4329.13,
+      "preClose": 4343.4,
+      "mainNet": 924816640.0,
+      "rank": 1,
+      "passed": 2,
+      "qualified": false,
+      "score": 50.45,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 1,
+      "bigUpCount": 2
+    },
+    {
+      "code": "BK1277",
+      "name": "白酒Ⅱ",
+      "kind": "Industry board",
+      "price": 4439.18,
+      "pct": 2.21,
+      "amount": 16138165247.0,
+      "turnover": 1.76,
+      "open": 4329.13,
+      "preClose": 4343.4,
+      "mainNet": 924816640.0,
+      "rank": 2,
+      "passed": 2,
+      "qualified": false,
+      "score": 50.1,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 1,
+      "bigUpCount": 2
+    },
+    {
+      "code": "BK0816",
+      "name": "昨日连板",
+      "kind": "Concept board",
+      "price": 90.06,
+      "pct": 1.69,
+      "amount": 12192912702.0,
+      "turnover": 13.46,
+      "open": 90.41,
+      "preClose": 88.56,
+      "mainNet": -388075872.0,
       "rank": 5,
       "passed": 2,
       "qualified": false,
@@ -131,16 +201,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK0710",
-      "name": "量子科技",
-      "kind": "Concept board",
-      "price": 3024.83,
-      "pct": 2.49,
-      "amount": 46331996829.0,
-      "turnover": 1.01,
-      "open": 3050.94,
-      "preClose": 2951.39,
-      "mainNet": 232589824.0,
+      "code": "BK1453",
+      "name": "彩电",
+      "kind": "Industry board",
+      "price": 4323.59,
+      "pct": 1.62,
+      "amount": 7031220381.0,
+      "turnover": 7.89,
+      "open": 4260.78,
+      "preClose": 4254.73,
+      "mainNet": 1036016256.0,
       "rank": 6,
       "passed": 2,
       "qualified": false,
@@ -150,69 +220,21 @@
         "[SectorGate] Board amount expands at least 1.30x"
       ],
       "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1261",
-      "name": "种植业",
-      "kind": "Industry board",
-      "price": 2346.05,
-      "pct": 2.3,
-      "amount": 2474494991.0,
-      "turnover": 1.94,
-      "open": 2296.11,
-      "preClose": 2293.2,
-      "mainNet": 271832247.0,
-      "rank": 8,
-      "passed": 2,
-      "qualified": false,
-      "score": 48.0,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
+      "amountRatio": 2.29,
       "limitUpCount": 1,
-      "bigUpCount": 3
+      "bigUpCount": 1
     },
     {
       "code": "BK0477",
       "name": "酿酒概念",
       "kind": "Concept board",
-      "price": 39703.52,
-      "pct": 2.17,
-      "amount": 8375789905.0,
-      "turnover": 0.73,
+      "price": 39271.58,
+      "pct": 1.06,
+      "amount": 18240016858.0,
+      "turnover": 1.46,
       "open": 38779.58,
       "preClose": 38860.43,
-      "mainNet": 721328320.0,
-      "rank": 9,
-      "passed": 2,
-      "qualified": false,
-      "score": 47.65,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1260",
-      "name": "渔业",
-      "kind": "Industry board",
-      "price": 1022.25,
-      "pct": 1.99,
-      "amount": 1189257742.0,
-      "turnover": 6.66,
-      "open": 999.71,
-      "preClose": 1002.26,
-      "mainNet": 20290723.0,
+      "mainNet": 941835648.0,
       "rank": 11,
       "passed": 2,
       "qualified": false,
@@ -224,16 +246,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1593",
-      "name": "通信终端及配件",
+      "code": "BK1611",
+      "name": "国有大型银行Ⅲ",
       "kind": "Industry board",
-      "price": 3694.93,
-      "pct": 1.8,
-      "amount": 12319516812.0,
-      "turnover": 3.81,
-      "open": 3709.04,
-      "preClose": 3629.77,
-      "mainNet": 39193600.0,
+      "price": 3801.22,
+      "pct": 0.99,
+      "amount": 12889262513.0,
+      "turnover": 0.17,
+      "open": 3759.69,
+      "preClose": 3764.14,
+      "mainNet": 383218240.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -245,62 +267,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1518",
-      "name": "种子",
+      "code": "BK1449",
+      "name": "冰洗",
       "kind": "Industry board",
-      "price": 4156.86,
-      "pct": 3.98,
-      "amount": 1845234896.0,
-      "turnover": 3.58,
-      "open": 4010.0,
-      "preClose": 3997.76,
-      "mainNet": 252661707.0,
-      "rank": 1,
-      "passed": 1,
-      "qualified": false,
-      "score": 34.05,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1575",
-      "name": "白酒Ⅲ",
-      "kind": "Industry board",
-      "price": 4496.83,
-      "pct": 3.53,
-      "amount": 7684948175.0,
-      "turnover": 0.99,
-      "open": 4329.13,
-      "preClose": 4343.4,
-      "mainNet": 713543744.0,
-      "rank": 2,
-      "passed": 1,
-      "qualified": false,
-      "score": 33.7,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1277",
-      "name": "白酒Ⅱ",
-      "kind": "Industry board",
-      "price": 4496.83,
-      "pct": 3.53,
-      "amount": 7684948175.0,
-      "turnover": 0.99,
-      "open": 4329.13,
-      "preClose": 4343.4,
-      "mainNet": 713543744.0,
+      "price": 1802.46,
+      "pct": 2.09,
+      "amount": 1349513139.0,
+      "turnover": 1.07,
+      "open": 1770.27,
+      "preClose": 1765.6,
+      "mainNet": 112241408.0,
       "rank": 3,
       "passed": 1,
       "qualified": false,
@@ -314,16 +290,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1514",
-      "name": "水产养殖",
+      "code": "BK1518",
+      "name": "种子",
       "kind": "Industry board",
-      "price": 735.2,
-      "pct": 2.79,
-      "amount": 937624106.0,
-      "turnover": 7.22,
-      "open": 715.96,
-      "preClose": 715.26,
-      "mainNet": 6571320.0,
+      "price": 4071.49,
+      "pct": 1.84,
+      "amount": 3722514824.0,
+      "turnover": 7.36,
+      "open": 4010.0,
+      "preClose": 3997.76,
+      "mainNet": 488427309.0,
       "rank": 4,
       "passed": 1,
       "qualified": false,
@@ -337,16 +313,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1297",
-      "name": "图片媒体",
+      "code": "BK1347",
+      "name": "纺织鞋类制造",
       "kind": "Industry board",
-      "price": 2465.2,
-      "pct": 2.39,
-      "amount": 355531731.0,
-      "turnover": 3.56,
-      "open": 2463.51,
-      "preClose": 2407.75,
-      "mainNet": 37871384.0,
+      "price": 467.18,
+      "pct": 1.53,
+      "amount": 119711303.0,
+      "turnover": 0.27,
+      "open": 458.57,
+      "preClose": 460.15,
+      "mainNet": -10505433.0,
       "rank": 7,
       "passed": 1,
       "qualified": false,
@@ -360,16 +336,39 @@
       "bigUpCount": 0
     },
     {
-      "code": "BK1449",
-      "name": "冰洗",
+      "code": "BK1239",
+      "name": "白色家电",
       "kind": "Industry board",
-      "price": 1802.43,
-      "pct": 2.09,
-      "amount": 537973519.0,
-      "turnover": 0.56,
-      "open": 1770.27,
-      "preClose": 1765.6,
-      "mainNet": 86184377.0,
+      "price": 3151.46,
+      "pct": 1.5,
+      "amount": 5796418546.0,
+      "turnover": 0.79,
+      "open": 3113.29,
+      "preClose": 3104.88,
+      "mainNet": 263678000.0,
+      "rank": 9,
+      "passed": 1,
+      "qualified": false,
+      "score": 31.25,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1577",
+      "name": "啤酒",
+      "kind": "Industry board",
+      "price": 2317.47,
+      "pct": 1.2,
+      "amount": 1286414279.0,
+      "turnover": 0.9,
+      "open": 2288.89,
+      "preClose": 2289.98,
+      "mainNet": 33005125.0,
       "rank": 10,
       "passed": 1,
       "qualified": false,
@@ -383,18 +382,145 @@
       "bigUpCount": 0
     }
   ],
-  "recommendations": [],
+  "recommendations": [
+    {
+      "rank": 1,
+      "code": "600198",
+      "name": "大唐电信",
+      "market": "SH",
+      "price": 8.01,
+      "pct": 10.03,
+      "amount": 686349057.0,
+      "turnover": 6.59,
+      "industry": "通信设备",
+      "confidence": 90.56,
+      "winRate": 90.56,
+      "strategyTag": "TAIL_MAIN",
+      "actionable": false,
+      "executionMode": "QUEUE_ONLY",
+      "entryFeasibilityStatus": "SEALED_LIMIT_UP",
+      "entryFeasibilityScore": 15,
+      "strategyId": "TAIL_T1_V31_EMPIRICAL",
+      "candidateStatus": "STRONG_CANDIDATE",
+      "recommendationMode": "STANDARD",
+      "delayedEntryWatch": false,
+      "finalScore": 90.56,
+      "t1EdgeScore": 90.56,
+      "expectedReturnPct": 6.29,
+      "riskPct": 1.79,
+      "signalType": "T1_STABLE_LIMIT_UP",
+      "overnightCrowdingScore": 5.0,
+      "executionToleranceScore": 100.0,
+      "simpleExecutionScore": 100.0,
+      "recoveryAfter0935Score": 85.0,
+      "initialPlan": "PLAN_S",
+      "nextDayPlan": {
+        "auctionWatchTime": "09:25-09:30",
+        "firstNodeTime": "09:30-09:35",
+        "firstSellRatio": [
+          0.4,
+          0.5
+        ],
+        "openingOverride": true,
+        "strongRepairAction": "DEFER_FIRST_SELL_TO_0935",
+        "classifyTime": "09:35",
+        "weakAction": "SELL_ALL_REMAINDER_NOW",
+        "neutralTotalRemainder": 0.2,
+        "strongRemainder": [
+          0.5,
+          0.6
+        ],
+        "finalExitTime": "10:00",
+        "limitUpException": true
+      },
+      "board": {
+        "code": "BK1051",
+        "name": "昨日连板_含一字",
+        "passed": 4,
+        "score": 80.8
+      },
+      "criteria": {
+        "board": [
+          "[SectorGate] Tail rank remains top-15 positive",
+          "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+          "[SectorGate] Board amount expands at least 1.30x",
+          "[SectorGate] Leaders have follow-through support"
+        ],
+        "stock": [
+          "[TAIL_T1_V31_EMPIRICAL] Mid-trend tail setup",
+          "[StockGate] Amount ratio is controlled",
+          "[StockGate] MA5 is rising",
+          "[StockGate] Prior trend was established before today's surge",
+          "[StockGate] MA5 deviation stays below 15%",
+          "[StockGate] Mid-stage gain is not crowded",
+          "[StockGate] Breakout/reclaim structure remains valid",
+          "[StockGate] Main/super capital is not both negative",
+          "[StockGate] Turnover fits trend or strong-close type",
+          "[StockGate] Close position is at least 0.70",
+          "[StockGate] High-to-close pullback is at most 2.5%",
+          "[StockGate] Price holds VWAP",
+          "[StockGate] Stock is in the board front 20%",
+          "[StockGate] Deal amount supports next-morning exit",
+          "[TailGate] A valid v3.1 signal is present",
+          "[TailGate] Close holds above VWAP",
+          "[TailGate] Close position stays at least 0.70",
+          "[TailGate] Pullback from high is at most 2.5%",
+          "[TailGate] No distribution upper shadow",
+          "[TailGate] Capital or price spread confirms support",
+          "[TailGate] Fixed-node execution tolerance passes"
+        ]
+      },
+      "buyPlan": {
+        "type": "[TAIL_MAIN] T1 stable limit-up",
+        "timeWindow": "13:30 watch; 14:10-14:35 confirm; 14:35+ limit-up/reseal only",
+        "trigger": "Only use a stable seal with sector synchronization; repeated opening or fading orders cancel the entry.",
+        "priceRange": [
+          7.95,
+          8.04
+        ],
+        "quality": 26,
+        "priority": 9,
+        "strategyTag": "TAIL_MAIN",
+        "signalType": "T1_STABLE_LIMIT_UP"
+      },
+      "sellPlan": {
+        "targetPrice": 8.45,
+        "targetTime": "Next day 09:25 auction watch; 09:30-09:35 opening confirmation; exit non-limit-up remainder at 10:00.",
+        "strategy": "v3.1: freeze the overnight target, confirm opening repair at 09:30-09:35, and exit non-limit-up remainder at 10:00.",
+        "takeProfit": 8.45,
+        "timeWindow": "Next day 09:25 auction watch; 09:30-09:35 opening confirmation; exit non-limit-up remainder at 10:00."
+      },
+      "stopPlan": {
+        "stopLoss": 7.81,
+        "rules": [
+          "09:25 auction only sets the opening bias; do not sell mechanically before the open",
+          "09:30-09:35 confirm follow-through: strong repair may override the overnight defensive plan",
+          "09:35 classify WEAK/NEUTRAL/STRONG; WEAK sells all remainder",
+          "10:00 sell every non-limit-up remainder; never widen the stop"
+        ]
+      },
+      "sourceLinks": [
+        {
+          "name": "Eastmoney quote",
+          "url": "https://quote.eastmoney.com/sh600198.html"
+        },
+        {
+          "name": "10jqka stock page",
+          "url": "https://stockpage.10jqka.com.cn/600198/"
+        },
+        {
+          "name": "Yicai news",
+          "url": "https://www.yicai.com/news/"
+        }
+      ],
+      "sparkline": []
+    }
+  ],
   "news": [
     {
       "source": "Eastmoney News",
-      "title": "A股三大指数缩量收跌 化工板块逆市掀涨停潮",
-      "url": "https://finance.eastmoney.com/a/202612033946481387.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "封单超180万手！新央企组建引爆化工板块 行业景气拐点可期(附股)",
-      "url": "https://finance.eastmoney.com/a/202612033946368232.html",
+      "title": "亚太市场突现大调整！宽基ETF再度异动 发生了什么？",
+      "url": "https://finance.eastmoney.com/a/202612043947535570.html",
       "time": ""
     },
     {
@@ -405,26 +531,32 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "A股首张“未按规定暂停证券交易”立案告知书出炉，背后杭州锦江集团资本运作或受阻",
-      "url": "https://finance.eastmoney.com/a/202612043947485316.html",
+      "title": "A股三大指数缩量收跌 化工板块逆市掀涨停潮",
+      "url": "https://finance.eastmoney.com/a/202612033946481387.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "兴业证券：坚定看好2027年保险板块投资机会",
-      "url": "https://finance.eastmoney.com/a/202612043947479213.html",
+      "title": "重阳投资董事长王庆：2027年投资策略将从“杠铃策略”转向“纺锤策略”，聚焦被市场忽略的中间成长性资产｜2026华夏机构投资者年会",
+      "url": "https://finance.eastmoney.com/a/202612043947593170.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高",
-      "url": "https://finance.eastmoney.com/a/202612043947486436.html",
+      "title": "李迅雷：稳股市在很大程度上就是稳预期",
+      "url": "https://finance.eastmoney.com/a/202612043947582194.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
       "title": "东方财富证券开户",
       "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
       "time": ""
     }
   ]
