@@ -1,56 +1,67 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-04T10:26:15.363751+08:00",
+    "generatedAt": "2026-12-04T10:30:05.057428+08:00",
     "tradingDate": "2026-12-04",
-    "mode": "cached-fallback",
+    "mode": "fast-snapshot",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
       {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
-      {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1261%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "note": "OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
         "url": "https://www.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
         "url": "https://www.yicai.com/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: <urlopen error _ssl.c:1001: The handshake operation timed out>",
+      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 18.34
+    "runtimeSeconds": 170.42
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 12,
+    "qualifiedBoardCount": 0,
     "monitor": {
-      "emotionScore": 76,
-      "marketGateScore": 4,
+      "emotionScore": 50,
+      "marketGateScore": 0,
       "marketGatePassed": true,
       "hardVeto": false,
-      "riskLevel": "NORMAL",
-      "dailyStress": false,
-      "emergencyVeto": false,
+      "riskLevel": "CAUTION",
       "fiveDayTrend": {
         "available": true,
         "level": "RISING",
@@ -85,213 +96,79 @@
             "ma5Rising": true,
             "closeAboveMa5": true
           }
-        }
+        },
+        "cached": true
       },
-      "limitUpCount": 37,
-      "limitDownCount": 12,
-      "bigDownCount": 50,
-      "limitTouchCount": 51,
-      "brokenBoardCount": 14,
-      "brokenBoardRate": 0.275,
-      "breadthSampleSize": 200,
-      "breadthMethod": "top-100 plus bottom-100 movers",
-      "topBoardPct": 8.72,
-      "note": "Five-day index trend controls normal closure; a single weak day becomes CAUTION unless emergency stress is reached."
+      "limitUpCount": null,
+      "limitDownCount": null,
+      "brokenBoardRate": null,
+      "note": "Market monitor fell back to board strength."
     }
   },
   "boards": [
     {
-      "code": "IND_1e39751b",
-      "name": "半导体",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 8.72,
-      "amount": 13141180312.170002,
-      "turnover": 5.54,
-      "open": null,
-      "preClose": null,
-      "mainNet": 1368862906.0,
+      "code": "BK1331",
+      "name": "数字芯片设计",
+      "kind": "Industry board",
+      "price": 21123.5,
+      "pct": 2.61,
+      "amount": 62556687073.0,
+      "turnover": 2.92,
+      "open": 21044.11,
+      "preClose": 20586.26,
+      "mainNet": 4861644800.0,
       "rank": 5,
-      "passed": 4,
-      "qualified": true,
-      "score": 81.85,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Board amount expands at least 1.30x",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 3,
-      "bigUpCount": 13
-    },
-    {
-      "code": "IND_5570cd0d",
-      "name": "IT服务Ⅱ",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 8.44,
-      "amount": 19249003864.07,
-      "turnover": 25.93,
-      "open": null,
-      "preClose": null,
-      "mainNet": 1963424854.0,
-      "rank": 6,
-      "passed": 4,
-      "qualified": true,
-      "score": 81.5,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Board amount expands at least 1.30x",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 2,
-      "bigUpCount": 5
-    },
-    {
-      "code": "IND_81cd5e3e",
-      "name": "通信设备",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 11.49,
-      "amount": 5935670741.32,
-      "turnover": 12.48,
-      "open": null,
-      "preClose": null,
-      "mainNet": 634694502.0,
-      "rank": 1,
-      "passed": 3,
-      "qualified": false,
-      "score": 66.85,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 4,
-      "bigUpCount": 5
-    },
-    {
-      "code": "IND_bdc41ee6",
-      "name": "塑料",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 10.4,
-      "amount": 1583443731.9199998,
-      "turnover": 5.05,
-      "open": null,
-      "preClose": null,
-      "mainNet": 163435729.0,
-      "rank": 2,
-      "passed": 3,
-      "qualified": false,
-      "score": 66.5,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 3,
-      "bigUpCount": 4
-    },
-    {
-      "code": "IND_6d250202",
-      "name": "计算机设备",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 9.77,
-      "amount": 5089092537.900001,
-      "turnover": 12.66,
-      "open": null,
-      "preClose": null,
-      "mainNet": 684949639.0,
-      "rank": 4,
-      "passed": 3,
-      "qualified": false,
-      "score": 65.8,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 2,
-      "bigUpCount": 5
-    },
-    {
-      "code": "IND_c7dd8999",
-      "name": "专用设备",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 8.24,
-      "amount": 798617142.08,
-      "turnover": 4.5,
-      "open": null,
-      "preClose": null,
-      "mainNet": 116980035.0,
-      "rank": 7,
-      "passed": 3,
-      "qualified": false,
-      "score": 64.75,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 3,
-      "bigUpCount": 4
-    },
-    {
-      "code": "IND_101752f4",
-      "name": "汽车零部件",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 7.89,
-      "amount": 4493486969.87,
-      "turnover": 8.81,
-      "open": null,
-      "preClose": null,
-      "mainNet": 356745329.0,
-      "rank": 8,
-      "passed": 3,
-      "qualified": false,
-      "score": 64.4,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 8
-    },
-    {
-      "code": "IND_c0c13944",
-      "name": "医疗器械",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 9.88,
-      "amount": 1488922785.14,
-      "turnover": 5.67,
-      "open": null,
-      "preClose": null,
-      "mainNet": 272448558.0,
-      "rank": 3,
       "passed": 2,
       "qualified": false,
-      "score": 49.75,
+      "score": 49.05,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK0710",
+      "name": "量子科技",
+      "kind": "Concept board",
+      "price": 3024.83,
+      "pct": 2.49,
+      "amount": 46331996829.0,
+      "turnover": 1.01,
+      "open": 3050.94,
+      "preClose": 2951.39,
+      "mainNet": 232589824.0,
+      "rank": 6,
+      "passed": 2,
+      "qualified": false,
+      "score": 48.7,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Board amount expands at least 1.30x"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1261",
+      "name": "种植业",
+      "kind": "Industry board",
+      "price": 2346.05,
+      "pct": 2.3,
+      "amount": 2474494991.0,
+      "turnover": 1.94,
+      "open": 2296.11,
+      "preClose": 2293.2,
+      "mainNet": 271832247.0,
+      "rank": 8,
+      "passed": 2,
+      "qualified": false,
+      "score": 48.0,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive",
         "[SectorGate] Leaders have follow-through support"
@@ -299,67 +176,43 @@
       "continuous": false,
       "amountRatio": null,
       "limitUpCount": 1,
-      "bigUpCount": 4
+      "bigUpCount": 3
     },
     {
-      "code": "IND_2edd84a2",
-      "name": "军工电子Ⅱ",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 7.63,
-      "amount": 3220558279.0,
-      "turnover": 4.27,
-      "open": null,
-      "preClose": null,
-      "mainNet": 172925771.0,
+      "code": "BK0477",
+      "name": "酿酒概念",
+      "kind": "Concept board",
+      "price": 39703.52,
+      "pct": 2.17,
+      "amount": 8375789905.0,
+      "turnover": 0.73,
+      "open": 38779.58,
+      "preClose": 38860.43,
+      "mainNet": 721328320.0,
       "rank": 9,
       "passed": 2,
       "qualified": false,
       "score": 47.65,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 3
-    },
-    {
-      "code": "IND_90b7c43b",
-      "name": "光学光电子",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 7.57,
-      "amount": 1225576600.56,
-      "turnover": 9.62,
-      "open": null,
-      "preClose": null,
-      "mainNet": -82107361.0,
-      "rank": 10,
-      "passed": 2,
-      "qualified": false,
-      "score": 47.3,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Leaders have follow-through support"
+        "[SectorGate] Board amount expands at least 1.30x"
       ],
       "continuous": false,
       "amountRatio": null,
       "limitUpCount": 0,
-      "bigUpCount": 3
+      "bigUpCount": 0
     },
     {
-      "code": "IND_a41622d7",
-      "name": "软件开发",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 7.34,
-      "amount": 694687142.2,
-      "turnover": 7.41,
-      "open": null,
-      "preClose": null,
-      "mainNet": 127962619.0,
+      "code": "BK1260",
+      "name": "渔业",
+      "kind": "Industry board",
+      "price": 1022.25,
+      "pct": 1.99,
+      "amount": 1189257742.0,
+      "turnover": 6.66,
+      "open": 999.71,
+      "preClose": 1002.26,
+      "mainNet": 20290723.0,
       "rank": 11,
       "passed": 2,
       "qualified": false,
@@ -371,16 +224,16 @@
       "bigUpCount": 0
     },
     {
-      "code": "IND_65934a7a",
-      "name": "通用设备",
-      "kind": "Industry fallback",
-      "price": null,
-      "pct": 6.89,
-      "amount": 4789059091.9,
-      "turnover": 8.3,
-      "open": null,
-      "preClose": null,
-      "mainNet": 512805475.0,
+      "code": "BK1593",
+      "name": "通信终端及配件",
+      "kind": "Industry board",
+      "price": 3694.93,
+      "pct": 1.8,
+      "amount": 12319516812.0,
+      "turnover": 3.81,
+      "open": 3709.04,
+      "preClose": 3629.77,
+      "mainNet": 39193600.0,
       "rank": 12,
       "passed": 2,
       "qualified": false,
@@ -388,6 +241,144 @@
       "criteria": [
         "Board is near the top of today's movers"
       ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1518",
+      "name": "种子",
+      "kind": "Industry board",
+      "price": 4156.86,
+      "pct": 3.98,
+      "amount": 1845234896.0,
+      "turnover": 3.58,
+      "open": 4010.0,
+      "preClose": 3997.76,
+      "mainNet": 252661707.0,
+      "rank": 1,
+      "passed": 1,
+      "qualified": false,
+      "score": 34.05,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1575",
+      "name": "白酒Ⅲ",
+      "kind": "Industry board",
+      "price": 4496.83,
+      "pct": 3.53,
+      "amount": 7684948175.0,
+      "turnover": 0.99,
+      "open": 4329.13,
+      "preClose": 4343.4,
+      "mainNet": 713543744.0,
+      "rank": 2,
+      "passed": 1,
+      "qualified": false,
+      "score": 33.7,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1277",
+      "name": "白酒Ⅱ",
+      "kind": "Industry board",
+      "price": 4496.83,
+      "pct": 3.53,
+      "amount": 7684948175.0,
+      "turnover": 0.99,
+      "open": 4329.13,
+      "preClose": 4343.4,
+      "mainNet": 713543744.0,
+      "rank": 3,
+      "passed": 1,
+      "qualified": false,
+      "score": 33.35,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1514",
+      "name": "水产养殖",
+      "kind": "Industry board",
+      "price": 735.2,
+      "pct": 2.79,
+      "amount": 937624106.0,
+      "turnover": 7.22,
+      "open": 715.96,
+      "preClose": 715.26,
+      "mainNet": 6571320.0,
+      "rank": 4,
+      "passed": 1,
+      "qualified": false,
+      "score": 33.0,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1297",
+      "name": "图片媒体",
+      "kind": "Industry board",
+      "price": 2465.2,
+      "pct": 2.39,
+      "amount": 355531731.0,
+      "turnover": 3.56,
+      "open": 2463.51,
+      "preClose": 2407.75,
+      "mainNet": 37871384.0,
+      "rank": 7,
+      "passed": 1,
+      "qualified": false,
+      "score": 31.95,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1449",
+      "name": "冰洗",
+      "kind": "Industry board",
+      "price": 1802.43,
+      "pct": 2.09,
+      "amount": 537973519.0,
+      "turnover": 0.56,
+      "open": 1770.27,
+      "preClose": 1765.6,
+      "mainNet": 86184377.0,
+      "rank": 10,
+      "passed": 1,
+      "qualified": false,
+      "score": 30.9,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
       "limitUpCount": 0,
       "bigUpCount": 0
     }
@@ -414,26 +405,26 @@
     },
     {
       "source": "Eastmoney News",
+      "title": "A股首张“未按规定暂停证券交易”立案告知书出炉，背后杭州锦江集团资本运作或受阻",
+      "url": "https://finance.eastmoney.com/a/202612043947485316.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
       "title": "兴业证券：坚定看好2027年保险板块投资机会",
       "url": "https://finance.eastmoney.com/a/202612043947479213.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "中国银河证券：业绩驱动+AI赋能仍是传媒互联网行业增长的核心驱动力",
-      "url": "https://finance.eastmoney.com/a/202612043947229387.html",
+      "title": "白酒板块集体反弹 贵州茅台收复1500元创近10个月新高",
+      "url": "https://finance.eastmoney.com/a/202612043947486436.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
       "title": "东方财富证券开户",
       "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
       "time": ""
     }
   ]
