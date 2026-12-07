@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-08T03:02:46.013228+08:00",
+    "generatedAt": "2026-12-08T04:00:04.029908+08:00",
     "tradingDate": "2026-12-08",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -37,7 +37,7 @@
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 31.52
+    "runtimeSeconds": 37.85
   },
   "market": {
     "recommendationCount": 0,
@@ -422,8 +422,14 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "中央政治局召开会议，金融街证券首席经济学家张一解读：稳增长路径更明晰，就业、投资、地产、资本市场成着力点",
-      "url": "https://finance.eastmoney.com/a/202612073949296214.html",
+      "title": "中央政治局会议定调2027年经济工作——实施积极有为宏观政策 加力稳就业、稳企业、稳市场、稳预期",
+      "url": "https://finance.eastmoney.com/a/202612083949327268.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "从“1到N”反哺“0到1”：超大规模市场助力中国硬核创新——专访复旦大学经济学院院长张军",
+      "url": "https://finance.eastmoney.com/a/202612083949327610.html",
       "time": ""
     }
   ]
