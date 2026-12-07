@@ -1,8 +1,8 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-07T18:28:44.410886+08:00",
-    "tradingDate": "2026-12-07",
+    "generatedAt": "2026-12-08T01:26:56.771021+08:00",
+    "tradingDate": "2026-12-08",
     "mode": "fast-snapshot",
     "activeStrategies": [],
     "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
@@ -12,7 +12,7 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1568%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
         "note": "OK"
       },
       {
@@ -24,47 +24,37 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 85.7
+    "runtimeSeconds": 32.77
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 0,
+    "qualifiedBoardCount": 1,
     "monitor": {
-      "emotionScore": 50,
-      "marketGateScore": 0,
+      "emotionScore": 64,
+      "marketGateScore": 3,
       "marketGatePassed": false,
       "hardVeto": true,
       "riskLevel": "RISK_OFF",
+      "dailyStress": true,
+      "emergencyVeto": true,
       "fiveDayTrend": {
         "available": true,
         "level": "FALLING",
@@ -102,10 +92,16 @@
         },
         "cached": true
       },
-      "limitUpCount": null,
-      "limitDownCount": null,
-      "brokenBoardRate": null,
-      "note": "Market monitor fell back to board strength."
+      "limitUpCount": 56,
+      "limitDownCount": 54,
+      "bigDownCount": 100,
+      "limitTouchCount": 69,
+      "brokenBoardCount": 13,
+      "brokenBoardRate": 0.188,
+      "breadthSampleSize": 200,
+      "breadthMethod": "top-100 plus bottom-100 movers",
+      "topBoardPct": 3.44,
+      "note": "Five-day index trend controls normal closure; a single weak day becomes CAUTION unless emergency stress is reached."
     }
   },
   "boards": [
@@ -120,44 +116,20 @@
       "open": 1814.34,
       "preClose": 1799.98,
       "mainNet": 122463696.0,
-      "rank": 6,
-      "passed": 3,
-      "qualified": false,
-      "score": 65.1,
+      "rank": 7,
+      "passed": 4,
+      "qualified": true,
+      "score": 81.15,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
       ],
       "continuous": true,
-      "amountRatio": 1.5,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1577",
-      "name": "啤酒",
-      "kind": "Industry board",
-      "price": 2373.89,
-      "pct": 2.98,
-      "amount": 2651471825.0,
-      "turnover": 1.86,
-      "open": 2284.78,
-      "preClose": 2305.16,
-      "mainNet": -95522385.0,
-      "rank": 10,
-      "passed": 3,
-      "qualified": false,
-      "score": 63.7,
-      "criteria": [
-        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": true,
-      "amountRatio": 1.74,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "amountRatio": 1.29,
+      "limitUpCount": 2,
+      "bigUpCount": 2
     },
     {
       "code": "BK1575",
@@ -171,17 +143,18 @@
       "preClose": 4435.85,
       "mainNet": 1618097152.0,
       "rank": 2,
-      "passed": 2,
+      "passed": 3,
       "qualified": false,
-      "score": 50.1,
+      "score": 66.5,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
-        "[SectorGate] Tail rank remains top-15 positive"
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Leaders have follow-through support"
       ],
       "continuous": true,
-      "amountRatio": 1.16,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "amountRatio": 1.1,
+      "limitUpCount": 1,
+      "bigUpCount": 4
     },
     {
       "code": "BK1277",
@@ -195,59 +168,43 @@
       "preClose": 4435.85,
       "mainNet": 1618097152.0,
       "rank": 3,
-      "passed": 2,
+      "passed": 3,
       "qualified": false,
-      "score": 49.75,
+      "score": 66.15,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
-        "[SectorGate] Tail rank remains top-15 positive"
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Leaders have follow-through support"
       ],
       "continuous": true,
-      "amountRatio": 1.16,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "amountRatio": 1.1,
+      "limitUpCount": 1,
+      "bigUpCount": 4
     },
     {
-      "code": "BK1586",
-      "name": "软饮料",
-      "kind": "Industry board",
-      "price": 1764.15,
-      "pct": 2.95,
-      "amount": 2775202483.0,
-      "turnover": 2.64,
-      "open": 1700.4,
-      "preClose": 1713.55,
-      "mainNet": 86774992.0,
-      "rank": 11,
-      "passed": 2,
+      "code": "BK0477",
+      "name": "酿酒概念",
+      "kind": "Concept board",
+      "price": 40568.7,
+      "pct": 3.6,
+      "amount": 28019618612.0,
+      "turnover": 2.49,
+      "open": 38910.89,
+      "preClose": 39158.57,
+      "mainNet": 1734597888.0,
+      "rank": 6,
+      "passed": 3,
       "qualified": false,
-      "score": 37,
+      "score": 65.1,
       "criteria": [
-        "Board is near the top of today's movers"
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
       ],
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1601",
-      "name": "医院",
-      "kind": "Industry board",
-      "price": 5842.41,
-      "pct": 2.93,
-      "amount": 5622137436.0,
-      "turnover": 2.65,
-      "open": 5650.7,
-      "preClose": 5675.92,
-      "mainNet": 754752528.0,
-      "rank": 12,
-      "passed": 2,
-      "qualified": false,
-      "score": 36,
-      "criteria": [
-        "Board is near the top of today's movers"
-      ],
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "continuous": false,
+      "amountRatio": 1.23,
+      "limitUpCount": 4,
+      "bigUpCount": 9
     },
     {
       "code": "BK1568",
@@ -261,14 +218,15 @@
       "preClose": 1741.35,
       "mainNet": 37596899.0,
       "rank": 1,
-      "passed": 1,
+      "passed": 2,
       "qualified": false,
-      "score": 34.05,
+      "score": 50.45,
       "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive"
       ],
-      "continuous": false,
-      "amountRatio": null,
+      "continuous": true,
+      "amountRatio": 1.0,
       "limitUpCount": 0,
       "bigUpCount": 2
     },
@@ -284,16 +242,17 @@
       "preClose": 553.67,
       "mainNet": 53645493.0,
       "rank": 4,
-      "passed": 1,
+      "passed": 2,
       "qualified": false,
-      "score": 33.0,
+      "score": 49.4,
       "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive"
       ],
-      "continuous": false,
-      "amountRatio": null,
+      "continuous": true,
+      "amountRatio": 1.0,
       "limitUpCount": 0,
-      "bigUpCount": 0
+      "bigUpCount": 1
     },
     {
       "code": "BK1559",
@@ -307,16 +266,17 @@
       "preClose": 1138.79,
       "mainNet": 87254425.0,
       "rank": 5,
-      "passed": 1,
+      "passed": 2,
       "qualified": false,
-      "score": 32.65,
+      "score": 49.05,
       "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive"
       ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "continuous": true,
+      "amountRatio": 1.0,
+      "limitUpCount": 1,
+      "bigUpCount": 1
     },
     {
       "code": "BK1498",
@@ -329,17 +289,18 @@
       "open": 1207.12,
       "preClose": 1212.19,
       "mainNet": 54347734.0,
-      "rank": 7,
-      "passed": 1,
+      "rank": 8,
+      "passed": 2,
       "qualified": false,
-      "score": 31.95,
+      "score": 48.0,
       "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive"
       ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "continuous": true,
+      "amountRatio": 1.0,
+      "limitUpCount": 1,
+      "bigUpCount": 1
     },
     {
       "code": "BK1271",
@@ -352,17 +313,18 @@
       "open": 1923.69,
       "preClose": 1934.58,
       "mainNet": 116427641.0,
-      "rank": 8,
-      "passed": 1,
+      "rank": 9,
+      "passed": 2,
       "qualified": false,
-      "score": 31.6,
+      "score": 47.65,
       "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive"
       ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "continuous": true,
+      "amountRatio": 1.0,
+      "limitUpCount": 1,
+      "bigUpCount": 1
     },
     {
       "code": "BK1465",
@@ -375,15 +337,58 @@
       "open": 5729.09,
       "preClose": 5783.87,
       "mainNet": 83680092.0,
-      "rank": 9,
-      "passed": 1,
+      "rank": 10,
+      "passed": 2,
       "qualified": false,
-      "score": 31.25,
+      "score": 47.3,
       "criteria": [
+        "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive"
       ],
-      "continuous": false,
-      "amountRatio": null,
+      "continuous": true,
+      "amountRatio": 1.0,
+      "limitUpCount": 0,
+      "bigUpCount": 1
+    },
+    {
+      "code": "BK1051",
+      "name": "昨日连板_含一字",
+      "kind": "Concept board",
+      "price": 315.96,
+      "pct": 3.01,
+      "amount": 10188296305.0,
+      "turnover": 10.9,
+      "open": 314.85,
+      "preClose": 306.72,
+      "mainNet": 45661232.0,
+      "rank": 11,
+      "passed": 2,
+      "qualified": false,
+      "score": 37,
+      "criteria": [
+        "Board is near the top of today's movers"
+      ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1577",
+      "name": "啤酒",
+      "kind": "Industry board",
+      "price": 2373.89,
+      "pct": 2.98,
+      "amount": 2651471825.0,
+      "turnover": 1.86,
+      "open": 2284.78,
+      "preClose": 2305.16,
+      "mainNet": -95522385.0,
+      "rank": 12,
+      "passed": 2,
+      "qualified": false,
+      "score": 36,
+      "criteria": [
+        "Board is near the top of today's movers"
+      ],
       "limitUpCount": 0,
       "bigUpCount": 0
     }
@@ -391,51 +396,39 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "美股开启“通宵”模式！对A股影响几何？",
+      "url": "https://finance.eastmoney.com/a/202612073948654688.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "亚太市场影响力将提高？详解美股开启23/5交易模式的逻辑根据SEC的数据，第二季度外国账户约占美股隔夜股票交易量的37%和隔夜美元交易量的24%。  1小时前",
-      "url": "https://www.yicai.com/news/103471224.html",
+      "source": "Eastmoney News",
+      "title": "中共中央政治局：完善资本市场稳市机制 促进资本市场平稳健康发展",
+      "url": "https://finance.eastmoney.com/a/202612073948830391.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "政治局会议明确“努力稳住房地产市场”，地产股闻声上涨业内认为，2027年需求端政策仍有加力空间。  1小时前",
-      "url": "https://www.yicai.com/news/103471214.html",
+      "source": "Eastmoney News",
+      "title": "中共中央政治局：推动房地产发展新模式基础制度平稳落地 努力稳住房地产市场",
+      "url": "https://finance.eastmoney.com/a/202612073948833040.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "政治局会议定调明年经济工作，扩大内需摆在突出位置加力稳就业、稳企业、稳市场、稳预期。  2小时前",
-      "url": "https://www.yicai.com/news/103471020.html",
+      "source": "Eastmoney News",
+      "title": "政策底已明确 情绪与资金如何回应？关注两场重要会议",
+      "url": "https://finance.eastmoney.com/a/202612073948697044.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "连板股追踪丨A股今日共53只个股涨停 神州信息3连板连板股追踪丨A股今日共53只个股涨停 神州信息3连板  2小时前",
-      "url": "https://www.yicai.com/news/103471080.html",
+      "source": "Eastmoney News",
+      "title": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口",
+      "url": "https://finance.eastmoney.com/a/202612063948622070.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "收盘｜上证指数跌0.5% 白酒板块走高沪深两市成交额1.57万亿，较上一个交易日缩量4489亿。  3小时前",
-      "url": "https://www.yicai.com/news/103471005.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "今日“白黄啤”酒股集体飘红、多股涨停，三季度流通市场仍在磨底春节酒水市场景气度仍待观望。  3小时前",
-      "url": "https://www.yicai.com/news/103471000.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "中国航展首日，国产飞机猛签大单中国商飞预测，未来中国有望成为全球最大的单一航空运输市场。  3小时前",
-      "url": "https://www.yicai.com/news/103470758.html",
+      "source": "Eastmoney News",
+      "title": "中央政治局召开会议，金融街证券首席经济学家张一解读：稳增长路径更明晰，就业、投资、地产、资本市场成着力点",
+      "url": "https://finance.eastmoney.com/a/202612073949296214.html",
       "time": ""
     }
   ]
