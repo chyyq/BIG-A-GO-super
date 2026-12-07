@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-07T18:24:06.169144+08:00",
+    "generatedAt": "2026-12-07T18:28:44.410886+08:00",
     "tradingDate": "2026-12-07",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,8 +12,8 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Quote snapshot and daily K-line history OK"
+        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1568%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "note": "OK"
       },
       {
         "name": "Eastmoney News",
@@ -24,14 +24,14 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
@@ -47,10 +47,13 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 93.57
+    "runtimeSeconds": 85.7
   },
   "market": {
     "recommendationCount": 0,
@@ -96,7 +99,8 @@
             "ma5Rising": false,
             "closeAboveMa5": false
           }
-        }
+        },
+        "cached": true
       },
       "limitUpCount": null,
       "limitDownCount": null,
@@ -266,7 +270,7 @@
       "continuous": false,
       "amountRatio": null,
       "limitUpCount": 0,
-      "bigUpCount": 0
+      "bigUpCount": 2
     },
     {
       "code": "BK1499",
@@ -387,45 +391,51 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "美股开启“通宵”模式！对A股影响几何？",
-      "url": "https://finance.eastmoney.com/a/202612073948654688.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中共中央政治局：完善资本市场稳市机制 促进资本市场平稳健康发展",
-      "url": "https://finance.eastmoney.com/a/202612073948830391.html",
+      "source": "Yicai",
+      "title": "亚太市场影响力将提高？详解美股开启23/5交易模式的逻辑根据SEC的数据，第二季度外国账户约占美股隔夜股票交易量的37%和隔夜美元交易量的24%。  1小时前",
+      "url": "https://www.yicai.com/news/103471224.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中共中央政治局：推动房地产发展新模式基础制度平稳落地 努力稳住房地产市场",
-      "url": "https://finance.eastmoney.com/a/202612073948833040.html",
+      "source": "Yicai",
+      "title": "政治局会议明确“努力稳住房地产市场”，地产股闻声上涨业内认为，2027年需求端政策仍有加力空间。  1小时前",
+      "url": "https://www.yicai.com/news/103471214.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "政策底已明确 情绪与资金如何回应？关注两场重要会议",
-      "url": "https://finance.eastmoney.com/a/202612073948697044.html",
+      "source": "Yicai",
+      "title": "政治局会议定调明年经济工作，扩大内需摆在突出位置加力稳就业、稳企业、稳市场、稳预期。  2小时前",
+      "url": "https://www.yicai.com/news/103471020.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "十大券商策略：重磅会议将至！市场有望迎核心催化 把握二次回踩布局窗口",
-      "url": "https://finance.eastmoney.com/a/202612063948622070.html",
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共53只个股涨停 神州信息3连板连板股追踪丨A股今日共53只个股涨停 神州信息3连板  2小时前",
+      "url": "https://www.yicai.com/news/103471080.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中国银河证券章俊：资本市场平稳运行已纳入2027年宏观经济全局统筹安排",
-      "url": "https://finance.eastmoney.com/a/202612073948991429.html",
+      "source": "Yicai",
+      "title": "收盘｜上证指数跌0.5% 白酒板块走高沪深两市成交额1.57万亿，较上一个交易日缩量4489亿。  3小时前",
+      "url": "https://www.yicai.com/news/103471005.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "浙商证券首席经济学家李超：我国经济的产业升级和出口竞争力仍有较强支撑",
-      "url": "https://finance.eastmoney.com/a/202612073948947686.html",
+      "source": "Yicai",
+      "title": "今日“白黄啤”酒股集体飘红、多股涨停，三季度流通市场仍在磨底春节酒水市场景气度仍待观望。  3小时前",
+      "url": "https://www.yicai.com/news/103471000.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "中国航展首日，国产飞机猛签大单中国商飞预测，未来中国有望成为全球最大的单一航空运输市场。  3小时前",
+      "url": "https://www.yicai.com/news/103470758.html",
       "time": ""
     }
   ]
