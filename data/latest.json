@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-09T02:05:20.156814+08:00",
+    "generatedAt": "2026-12-09T02:27:45.443516+08:00",
     "tradingDate": "2026-12-09",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -24,18 +24,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 41.39
+    "runtimeSeconds": 38.7
   },
   "market": {
     "recommendationCount": 0,
@@ -398,33 +398,51 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "中一签最多赚20万元 A股再现“大肉签”",
+      "url": "https://finance.eastmoney.com/a/202612083949831349.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "陶冬：科技突破爆发期，AI与资本市场双驱动“除了AI，生物科技、纳米技术、替代能源、外空建设等都可能打出新天地。”  昨天 23:29",
-      "url": "https://www.yicai.com/news/103473809.html",
+      "source": "Eastmoney News",
+      "title": "A股三大指数集体收涨 逾5200只个股上涨 航天装备板块涨幅居前",
+      "url": "https://finance.eastmoney.com/a/202612083949996979.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "资本市场稳市重点明晰，增量政策值得期待常态化资金保障、投融资改革配套细则等具体举措，有望进一步明确。  昨天 22:32",
-      "url": "https://www.yicai.com/news/103473768.html",
+      "source": "Eastmoney News",
+      "title": "陶冬：科技突破爆发期，AI与资本市场双驱动",
+      "url": "https://finance.eastmoney.com/a/202612083950436236.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "“还有9亿人没坐过飞机”，空客预测中国民航发展潜力依然巨大中国已是全球第二大航空市场，但人均乘机次数仍低于发达国家水平。  昨天 22:01",
-      "url": "https://www.yicai.com/news/103473746.html",
+      "source": "Eastmoney News",
+      "title": "资本市场稳市重点明晰，增量政策值得期待",
+      "url": "https://finance.eastmoney.com/a/202612083950410984.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "低利率叠加市场波动下，财富管理如何走出“卖产品”惯性机构要把长期陪伴真正嵌进产品供给与持有过程的每个关键节点。  昨天 21:17",
-      "url": "https://www.yicai.com/news/103473660.html",
+      "source": "Eastmoney News",
+      "title": "国联民生证券陶川：消费投资并举，落实“以进促稳”",
+      "url": "https://finance.eastmoney.com/a/202612083950408036.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强",
+      "url": "https://finance.eastmoney.com/a/202612083950407728.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "当美联储决议撞上英伟达冲刺10-Q！市场将迎“超级星期三”？",
+      "url": "https://finance.eastmoney.com/a/202612083949998194.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
       "time": ""
     }
   ]
