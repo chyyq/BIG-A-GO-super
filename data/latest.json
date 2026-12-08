@@ -1,48 +1,46 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-09T02:54:26.365912+08:00",
+    "generatedAt": "2026-12-09T02:58:24.355474+08:00",
     "tradingDate": "2026-12-09",
-    "mode": "cached-fallback",
+    "mode": "fast-snapshot",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
       {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
-      {
         "name": "Eastmoney",
         "ok": true,
         "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Quote snapshot and daily K-line history OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
-    "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
-    ],
-    "runtimeSeconds": 13.77
+    "errors": [],
+    "runtimeSeconds": 60.83
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 12,
+    "qualifiedBoardCount": 7,
     "monitor": {
       "emotionScore": 88,
       "marketGateScore": 4,
@@ -400,51 +398,33 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "中一签最多赚20万元 A股再现“大肉签”",
-      "url": "https://finance.eastmoney.com/a/202612083949831349.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "A股三大指数集体收涨 逾5200只个股上涨 航天装备板块涨幅居前",
-      "url": "https://finance.eastmoney.com/a/202612083949996979.html",
+      "source": "Yicai",
+      "title": "陶冬：科技突破爆发期，AI与资本市场双驱动“除了AI，生物科技、纳米技术、替代能源、外空建设等都可能打出新天地。”  昨天 23:29",
+      "url": "https://www.yicai.com/news/103473809.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "陶冬：科技突破爆发期，AI与资本市场双驱动",
-      "url": "https://finance.eastmoney.com/a/202612083950436236.html",
+      "source": "Yicai",
+      "title": "资本市场稳市重点明晰，增量政策值得期待常态化资金保障、投融资改革配套细则等具体举措，有望进一步明确。  昨天 22:32",
+      "url": "https://www.yicai.com/news/103473768.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "资本市场稳市重点明晰，增量政策值得期待",
-      "url": "https://finance.eastmoney.com/a/202612083950410984.html",
+      "source": "Yicai",
+      "title": "“还有9亿人没坐过飞机”，空客预测中国民航发展潜力依然巨大中国已是全球第二大航空市场，但人均乘机次数仍低于发达国家水平。  昨天 22:01",
+      "url": "https://www.yicai.com/news/103473746.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "国联民生证券陶川：消费投资并举，落实“以进促稳”",
-      "url": "https://finance.eastmoney.com/a/202612083950408036.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "美股三大指数震荡上涨 芯片股多数下跌 网络安全板块走强",
-      "url": "https://finance.eastmoney.com/a/202612083950407728.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "当美联储决议撞上英伟达冲刺10-Q！市场将迎“超级星期三”？",
-      "url": "https://finance.eastmoney.com/a/202612083949998194.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "source": "Yicai",
+      "title": "低利率叠加市场波动下，财富管理如何走出“卖产品”惯性机构要把长期陪伴真正嵌进产品供给与持有过程的每个关键节点。  昨天 21:17",
+      "url": "https://www.yicai.com/news/103473660.html",
       "time": ""
     }
   ]
