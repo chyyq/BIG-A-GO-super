@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-10T03:24:07.516355+08:00",
+    "generatedAt": "2026-12-10T03:29:07.855847+08:00",
     "tradingDate": "2026-12-10",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,7 +12,7 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1051%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
         "note": "OK"
       },
       {
@@ -24,14 +24,14 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
@@ -45,23 +45,26 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 63.57
+    "runtimeSeconds": 85.22
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 2,
+    "qualifiedBoardCount": 0,
     "monitor": {
-      "emotionScore": 58,
-      "marketGateScore": 2,
-      "marketGatePassed": true,
-      "hardVeto": false,
-      "riskLevel": "CAUTION",
+      "emotionScore": 50,
+      "marketGateScore": 0,
+      "marketGatePassed": false,
+      "hardVeto": true,
+      "riskLevel": "RISK_OFF",
       "fiveDayTrend": {
         "available": true,
         "level": "FALLING",
@@ -113,24 +116,22 @@
       "price": 99.8,
       "pct": 4.82,
       "amount": 13468964697.0,
-      "turnover": 23.46,
+      "turnover": 9.89,
       "open": 98.57,
       "preClose": 95.21,
       "mainNet": 42459552.0,
       "rank": 1,
-      "passed": 4,
-      "qualified": true,
-      "score": 83.25,
+      "passed": 2,
+      "qualified": false,
+      "score": 50.45,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
+        "[SectorGate] Tail rank remains top-15 positive"
       ],
       "continuous": true,
       "amountRatio": 1.0,
-      "limitUpCount": 4,
-      "bigUpCount": 5
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1051",
@@ -139,24 +140,22 @@
       "price": 347.64,
       "pct": 4.58,
       "amount": 14521734455.0,
-      "turnover": 15.78,
+      "turnover": 8.47,
       "open": 344.58,
       "preClose": 332.42,
       "mainNet": -34440192.0,
       "rank": 2,
-      "passed": 4,
-      "qualified": true,
-      "score": 82.9,
+      "passed": 2,
+      "qualified": false,
+      "score": 50.1,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
+        "[SectorGate] Tail rank remains top-15 positive"
       ],
       "continuous": true,
       "amountRatio": 1.0,
-      "limitUpCount": 5,
-      "bigUpCount": 6
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1563",
@@ -237,7 +236,7 @@
       "price": 66716.62,
       "pct": 2.41,
       "amount": 8354138642.0,
-      "turnover": 12.78,
+      "turnover": 15.97,
       "open": 65910.53,
       "preClose": 65145.98,
       "mainNet": 82065024.0,
@@ -396,51 +395,21 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "AI加密攻防升级！网安需求再升温 杠杆资金加仓这些股(名单)",
-      "url": "https://finance.eastmoney.com/a/202612093950504287.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "量子科技板块首只翻倍股出炉！龙头已五连板",
-      "url": "https://finance.eastmoney.com/a/202612093951063056.html",
+      "source": "Yicai",
+      "title": "面值退市风险来袭，金科股份等三家公司进入保壳倒计时部分公司以增持“护盘”，令股价重返1元上方，但回升势头难以维系，行情“昙花一现”。  昨天 20:39",
+      "url": "https://www.yicai.com/news/103475338.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "盘中突然爆发！多则利好瞬间引爆！国产GPU板块异动",
-      "url": "https://finance.eastmoney.com/a/202612093951018991.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数收跌 成交额不足1.5万亿 量子科技概念逆市走强",
-      "url": "https://finance.eastmoney.com/a/202612093951082436.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "资本市场稳定有根基有底气",
-      "url": "https://finance.eastmoney.com/a/202612103951549630.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "多层次资本市场精准赋能先进制造业做大做强",
-      "url": "https://finance.eastmoney.com/a/202612103951549529.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "191家A股公司实施第三季度利润分配",
-      "url": "https://finance.eastmoney.com/a/202612103951550290.html",
+      "source": "Yicai",
+      "title": "债券ETF五日进账近225亿，跨年债市等到拐点了吗？资金借道ETF回流债市，跨年行情到底在博弈什么  昨天 20:10",
+      "url": "https://www.yicai.com/news/103475312.html",
       "time": ""
     }
   ]
