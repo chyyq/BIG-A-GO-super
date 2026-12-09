@@ -1,62 +1,71 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-09T21:17:44.877445+08:00",
+    "generatedAt": "2026-12-09T21:24:57.981904+08:00",
     "tradingDate": "2026-12-09",
-    "mode": "cached-fallback",
+    "mode": "fast-snapshot",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
       {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
-      {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
+        "note": "Quote snapshot and daily K-line history OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 24.63
+    "runtimeSeconds": 99.77
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 12,
+    "qualifiedBoardCount": 1,
     "monitor": {
-      "emotionScore": 88,
-      "marketGateScore": 4,
-      "marketGatePassed": true,
-      "hardVeto": false,
-      "riskLevel": "CAUTION",
-      "dailyStress": false,
-      "emergencyVeto": false,
+      "emotionScore": 54,
+      "marketGateScore": 1,
+      "marketGatePassed": false,
+      "hardVeto": true,
+      "riskLevel": "RISK_OFF",
       "fiveDayTrend": {
         "available": true,
-        "level": "STABLE",
-        "gatePassed": true,
-        "score": 3,
-        "averageReturnPct": -0.77,
+        "level": "FALLING",
+        "gatePassed": false,
+        "score": 2,
+        "averageReturnPct": -1.71,
         "averagePositiveDays": 2.0,
         "risingIndexCount": 0,
         "aboveMa5IndexCount": 1,
@@ -74,21 +83,23 @@
             "closeAboveMa5": true
           },
           "shenzhen": {
-            "available": false,
-            "sampleCount": 0
+            "available": true,
+            "sampleCount": 5,
+            "from": "2026-12-02",
+            "to": "2026-12-08",
+            "returnPct": -2.66,
+            "positiveDays": 2,
+            "ma5": 10833.22,
+            "previousMa5": 10879.88,
+            "ma5Rising": false,
+            "closeAboveMa5": false
           }
         }
       },
-      "limitUpCount": 59,
-      "limitDownCount": 24,
-      "bigDownCount": 42,
-      "limitTouchCount": 64,
-      "brokenBoardCount": 6,
-      "brokenBoardRate": 0.094,
-      "breadthSampleSize": 200,
-      "breadthMethod": "top-100 plus bottom-100 movers",
-      "topBoardPct": 4.82,
-      "note": "Five-day index trend controls normal closure; a single weak day becomes CAUTION unless emergency stress is reached."
+      "limitUpCount": null,
+      "limitDownCount": null,
+      "brokenBoardRate": null,
+      "note": "Market monitor fell back to board strength."
     }
   },
   "boards": [
@@ -99,7 +110,7 @@
       "price": 99.8,
       "pct": 4.82,
       "amount": 13468964697.0,
-      "turnover": 15.88,
+      "turnover": 21.7,
       "open": 98.57,
       "preClose": 95.21,
       "mainNet": 42459552.0,
@@ -125,24 +136,22 @@
       "price": 347.64,
       "pct": 4.58,
       "amount": 14521734455.0,
-      "turnover": 9.92,
+      "turnover": 19.98,
       "open": 344.58,
       "preClose": 332.42,
       "mainNet": -34440192.0,
       "rank": 2,
-      "passed": 4,
-      "qualified": true,
-      "score": 82.9,
+      "passed": 2,
+      "qualified": false,
+      "score": 50.1,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Board amount expands at least 1.30x",
-        "[SectorGate] Leaders have follow-through support"
+        "[SectorGate] Board amount expands at least 1.30x"
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 5,
-      "bigUpCount": 6
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1645",
@@ -151,24 +160,22 @@
       "price": 66716.62,
       "pct": 2.41,
       "amount": 8354138642.0,
-      "turnover": 12.29,
+      "turnover": 23.75,
       "open": 65910.53,
       "preClose": 65145.98,
       "mainNet": 82065024.0,
       "rank": 6,
-      "passed": 4,
-      "qualified": true,
-      "score": 81.5,
+      "passed": 2,
+      "qualified": false,
+      "score": 48.7,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Board amount expands at least 1.30x",
-        "[SectorGate] Leaders have follow-through support"
+        "[SectorGate] Board amount expands at least 1.30x"
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 3,
-      "bigUpCount": 3
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK0885",
@@ -182,44 +189,17 @@
       "preClose": 1080.63,
       "mainNet": 1164157936.0,
       "rank": 7,
-      "passed": 4,
-      "qualified": true,
-      "score": 81.15,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Board amount expands at least 1.30x",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 2,
-      "bigUpCount": 5
-    },
-    {
-      "code": "BK1563",
-      "name": "自然景区",
-      "kind": "Industry board",
-      "price": 2693.5,
-      "pct": 2.86,
-      "amount": 2889621251.0,
-      "turnover": 6.16,
-      "open": 2629.29,
-      "preClose": 2618.56,
-      "mainNet": 165457072.0,
-      "rank": 3,
-      "passed": 3,
+      "passed": 2,
       "qualified": false,
-      "score": 66.15,
+      "score": 48.35,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
+        "[SectorGate] Board amount expands at least 1.30x"
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 2,
-      "bigUpCount": 2
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1075",
@@ -260,6 +240,29 @@
       "criteria": [
         "Board is near the top of today's movers"
       ],
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
+      "code": "BK1563",
+      "name": "自然景区",
+      "kind": "Industry board",
+      "price": 2693.5,
+      "pct": 2.86,
+      "amount": 2889621251.0,
+      "turnover": 6.16,
+      "open": 2629.29,
+      "preClose": 2618.56,
+      "mainNet": 165457072.0,
+      "rank": 3,
+      "passed": 1,
+      "qualified": false,
+      "score": 33.35,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
       "limitUpCount": 0,
       "bigUpCount": 0
     },
@@ -306,8 +309,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 1
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1119",
@@ -329,8 +332,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 1
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1502",
@@ -352,8 +355,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 1
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1255",
@@ -375,58 +378,28 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 1
+      "limitUpCount": 0,
+      "bigUpCount": 0
     }
   ],
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "AI加密攻防升级！网安需求再升温 杠杆资金加仓这些股(名单)",
-      "url": "https://finance.eastmoney.com/a/202612093950504287.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "盘中突然爆发！多则利好瞬间引爆！国产GPU板块异动",
-      "url": "https://finance.eastmoney.com/a/202612093951018991.html",
+      "source": "Yicai",
+      "title": "面值退市风险来袭，金科股份等三家公司进入保壳倒计时部分公司以增持“护盘”，令股价重返1元上方，但回升势头难以维系，行情“昙花一现”。  47分钟前",
+      "url": "https://www.yicai.com/news/103475338.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "量子科技板块首只翻倍股出炉！龙头已五连板",
-      "url": "https://finance.eastmoney.com/a/202612093951063056.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数收跌 成交额不足1.5万亿 量子科技概念逆市走强",
-      "url": "https://finance.eastmoney.com/a/202612093951082436.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "国海证券：关注后AI时代的三条配置主线",
-      "url": "https://finance.eastmoney.com/a/202612093951330117.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "上交所召开市场专家座谈会：会同有关方面抓紧研究出台更多增量政策",
-      "url": "https://finance.eastmoney.com/a/202612093951280112.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "source": "Yicai",
+      "title": "债券ETF五日进账近225亿，跨年债市等到拐点了吗？资金借道ETF回流债市，跨年行情到底在博弈什么  1小时前",
+      "url": "https://www.yicai.com/news/103475312.html",
       "time": ""
     }
   ]
