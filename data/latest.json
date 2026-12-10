@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-10T23:56:36.575429+08:00",
+    "generatedAt": "2026-12-10T23:57:44.530727+08:00",
     "tradingDate": "2026-12-10",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -24,18 +24,18 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [],
-    "runtimeSeconds": 57.34
+    "runtimeSeconds": 50.91
   },
   "market": {
     "recommendationCount": 0,
@@ -387,15 +387,51 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "A股大爆发！半导体、存储芯片、大消费集体飙涨！发生了什么？",
+      "url": "https://finance.eastmoney.com/a/202612103952155976.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "全球航空制造业巨头加码中国市场中国完备的规模化产业链、高效率和创新人才，正在助力全球航空制造产业的发展。  21分钟前",
-      "url": "https://www.yicai.com/news/103477444.html",
+      "source": "Eastmoney News",
+      "title": "中央经济工作会议：完善资本市场稳市机制 促进资本市场平稳健康发展",
+      "url": "https://finance.eastmoney.com/a/202612103952419123.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "9天5板 8天6板！两家热门A股最新提示风险",
+      "url": "https://finance.eastmoney.com/a/202612093951434089.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "美股三大指数均跌超1% 半导体板块下挫 美元指数创2025年4月以来最高水平",
+      "url": "https://finance.eastmoney.com/a/202612103952677231.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "美国11月CPI同比增长3.7% 符合市场预期",
+      "url": "https://finance.eastmoney.com/a/202612103952611754.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
       "time": ""
     }
   ]
