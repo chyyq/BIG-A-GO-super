@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-11T06:45:04.570943+08:00",
+    "generatedAt": "2026-12-11T07:16:28.675636+08:00",
     "tradingDate": "2026-12-11",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 30.04
+    "runtimeSeconds": 32.4
   },
   "market": {
     "recommendationCount": 0,
@@ -424,12 +424,6 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "完善稳市机制 筑牢资本市场平稳健康发展根基",
-      "url": "https://finance.eastmoney.com/a/202612113952791387.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
       "title": "全球市场：道指、纳指均跌超3% 费城半导体指数跌逾4% 国际金银价格重挫",
       "url": "https://finance.eastmoney.com/a/202612113952771810.html",
       "time": ""
@@ -438,6 +432,12 @@
       "source": "Eastmoney News",
       "title": "特朗普称美联储利率政策导致美国股市大幅下跌",
       "url": "https://finance.eastmoney.com/a/202612113952772764.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
       "time": ""
     }
   ]
