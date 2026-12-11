@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-12T06:16:49.624761+08:00",
+    "generatedAt": "2026-12-12T06:22:03.241599+08:00",
     "tradingDate": "2026-12-12",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 35.83
+    "runtimeSeconds": 31.58
   },
   "market": {
     "recommendationCount": 0,
@@ -418,8 +418,8 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "全球市场：道指、纳指均跌超3% 费城半导体指数跌逾4% 国际金银价格重挫",
-      "url": "https://finance.eastmoney.com/a/202612113952771810.html",
+      "title": "A股三大指数集体收跌 大消费板块逆市走强",
+      "url": "https://finance.eastmoney.com/a/202612113953404649.html",
       "time": ""
     },
     {
