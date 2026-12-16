@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T00:17:46.044243+08:00",
+    "generatedAt": "2026-12-17T00:20:43.966248+08:00",
     "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 48.91
+    "runtimeSeconds": 48.08
   },
   "market": {
     "recommendationCount": 0,
@@ -282,7 +282,7 @@
       "price": 1006.36,
       "pct": 2.59,
       "amount": 93421490855.0,
-      "turnover": 6.08,
+      "turnover": 4.02,
       "open": 971.87,
       "preClose": 981.0,
       "mainNet": 5674087680.0,
@@ -393,51 +393,39 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "突然拉升！A股、美股、韩股、日股集体异动！",
-      "url": "https://finance.eastmoney.com/a/202612163956743795.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "创业板指收盘涨超1% 机器人与光模块概念股走强",
-      "url": "https://finance.eastmoney.com/a/202612163956822157.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "深度解读：稳市机制首次写入中央经济工作会议年度部署，筑牢资本市场“稳”的制度根基",
-      "url": "https://finance.eastmoney.com/a/202612163957080738.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "上交所：加强IPO、再融资、融资融券等逆周期调节 积极推动中长期资金入市",
-      "url": "https://finance.eastmoney.com/a/202612163956828490.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "title": "从年初追涨到年底浮亏：“黄金牛”止步，投资者清点隐藏账本金价波动已经从市场报价传导至个人投资者的实际账户。  昨天 21:25",
+      "url": "https://www.yicai.com/news/103493922.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "股市生态关乎经济转型能否突破表层调整股市生态的完善程度，直接决定结构性矛盾的化解深度，决定经济转型能否突破表层调整，进而完成根本性范式升级。  昨天 20:56",
+      "url": "https://www.yicai.com/news/103493856.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "如何把经济增长转化为股市的上涨通过合理的股权融资与回购机制使公司利润增长更充分地转化为每股盈利增长。  昨天 20:56",
+      "url": "https://www.yicai.com/news/103493853.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "朱忠明会见林德公司全球董事会主席兼首席执行官蓝胜杰进一步加大在沪投资布局力度，把更多重点项目、业务单元和功能板块放在上海。  昨天 19:51",
+      "url": "https://www.yicai.com/news/103493730.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "中资期货公司加速海外布局，LME证实永安期货正申请会员张柏廉说，加强中国与国际金属市场之间的联系，是LME的核心战略重点之一。  昨天 19:36",
+      "url": "https://www.yicai.com/news/103493631.html",
       "time": ""
     }
   ]
