@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T01:27:14.256360+08:00",
+    "generatedAt": "2026-12-17T01:30:34.034620+08:00",
     "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -19,7 +19,7 @@
         "name": "Eastmoney News",
         "ok": true,
         "url": "https://finance.eastmoney.com/a/cjjsp.html",
-        "note": "Optional news source OK"
+        "note": "Optional news source skipped; quote data is unaffected."
       },
       {
         "name": "10jqka",
@@ -34,8 +34,10 @@
         "note": "Optional news source OK"
       }
     ],
-    "errors": [],
-    "runtimeSeconds": 34.7
+    "errors": [
+      "Eastmoney News news skipped: The read operation timed out"
+    ],
+    "runtimeSeconds": 53.39
   },
   "market": {
     "recommendationCount": 0,
@@ -282,7 +284,7 @@
       "price": 1006.36,
       "pct": 2.59,
       "amount": 93421490855.0,
-      "turnover": 6.08,
+      "turnover": 4.02,
       "open": 971.87,
       "preClose": 981.0,
       "mainNet": 5674087680.0,
