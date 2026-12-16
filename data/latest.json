@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T01:37:21.297192+08:00",
+    "generatedAt": "2026-12-17T04:53:27.873646+08:00",
     "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 34.49
+    "runtimeSeconds": 33.32
   },
   "market": {
     "recommendationCount": 0,
@@ -412,12 +412,6 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "深度解读：稳市机制首次写入中央经济工作会议年度部署，筑牢资本市场“稳”的制度根基",
-      "url": "https://finance.eastmoney.com/a/202612163957080738.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
       "title": "上交所：加强IPO、再融资、融资融券等逆周期调节 积极推动中长期资金入市",
       "url": "https://finance.eastmoney.com/a/202612163956828490.html",
       "time": ""
@@ -438,6 +432,12 @@
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "从年初追涨到年底浮亏：“黄金牛”止步，投资者清点隐藏账本金价波动已经从市场报价传导至个人投资者的实际账户。  昨天 21:25",
+      "url": "https://www.yicai.com/news/103493922.html",
       "time": ""
     }
   ]
