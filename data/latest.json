@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T21:06:42.147510+08:00",
+    "generatedAt": "2026-12-17T21:36:23.091218+08:00",
     "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -25,7 +25,7 @@
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "note": "Optional news source skipped; quote data is unaffected."
       },
       {
         "name": "Yicai",
@@ -35,9 +35,10 @@
       }
     ],
     "errors": [
-      "Market monitor is RISK_OFF; no new buy recommendation generated."
+      "Market monitor is RISK_OFF; no new buy recommendation generated.",
+      "10jqka news skipped: <urlopen error _ssl.c:1001: The handshake operation timed out>"
     ],
-    "runtimeSeconds": 52.1
+    "runtimeSeconds": 58.44
   },
   "market": {
     "recommendationCount": 0,
@@ -160,7 +161,7 @@
       "price": 6111.1,
       "pct": 3.06,
       "amount": 20376653734.0,
-      "turnover": 4.94,
+      "turnover": 5.61,
       "open": 5925.39,
       "preClose": 5929.86,
       "mainNet": 277809344.0,
@@ -238,7 +239,7 @@
       "price": 380.94,
       "pct": 3.86,
       "amount": 5204443482.0,
-      "turnover": 5.08,
+      "turnover": 10.04,
       "open": 380.69,
       "preClose": 366.78,
       "mainNet": 26678832.0,
@@ -288,7 +289,7 @@
       "price": 4465.0,
       "pct": 2.61,
       "amount": 1932177432.0,
-      "turnover": 3.03,
+      "turnover": 3.08,
       "open": 4376.78,
       "preClose": 4351.58,
       "mainNet": 264857378.0,
@@ -396,51 +397,51 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "爆买长鑫科技之后 A股知名“牛散夫妻档”又大买沐曦股份 两笔持仓市值已达12亿元",
-      "url": "https://finance.eastmoney.com/a/202612173957234482.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数涨跌不一 成交额不足1.4万亿 消费电子板块领涨",
-      "url": "https://finance.eastmoney.com/a/202612173957884169.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "努力稳住房地产市场 全国多地拟适时研究出台支持政策",
-      "url": "https://finance.eastmoney.com/a/202612173957763092.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
-      "url": "https://topic.eastmoney.com/detail/hsbjysjqnzq.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "title": "超八成消费基金月内收红，年末资金站在赛道轮换路口消费板块重回牌桌，压在箱底的白酒股，似乎又香了。  46分钟前",
+      "url": "https://www.yicai.com/news/103495516.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "2026年A股IPO：长鑫科技领衔硬科技上市潮，新股首日零破发打新高光年份  48分钟前",
+      "url": "https://www.yicai.com/news/103495633.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "“上海金”十年，人民币黄金资产走向全球配置中国黄金市场经过十年发展，已成为全球重要的定价基准之一。  53分钟前",
+      "url": "https://www.yicai.com/news/103495645.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "国务院食安办对黑龙江哈尔滨屠宰销售濒死猪肉事件查处挂牌督办农业农村部、市场监管总局已组成工作组第一时间赴当地督促指导。  1小时前",
+      "url": "https://www.yicai.com/news/103495618.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "记录创新发展的时代轨迹，2026第一财经资本市场价值调研年度企业及案例揭晓  1小时前",
+      "url": "https://www.yicai.com/news/103495555.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "中兴终端架构调整，手机业务走向市场化独立运作中兴通讯已启动终端业务架构调整，明确子公司申启纪元实施独立经营和市场化运作。  1小时前",
+      "url": "https://www.yicai.com/news/103495537.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "失意中国市场，K-beauty“西进”押注北美近年来韩国化妆品全球出口持续增长，欧美市场正在成为新的增长引擎。  2小时前",
+      "url": "https://www.yicai.com/news/103495477.html",
       "time": ""
     }
   ]
