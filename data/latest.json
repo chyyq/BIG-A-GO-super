@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T21:36:23.091218+08:00",
+    "generatedAt": "2026-12-17T21:40:59.808932+08:00",
     "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -25,7 +25,7 @@
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source skipped; quote data is unaffected."
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
@@ -35,10 +35,9 @@
       }
     ],
     "errors": [
-      "Market monitor is RISK_OFF; no new buy recommendation generated.",
-      "10jqka news skipped: <urlopen error _ssl.c:1001: The handshake operation timed out>"
+      "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 58.44
+    "runtimeSeconds": 48.94
   },
   "market": {
     "recommendationCount": 0,
@@ -161,7 +160,7 @@
       "price": 6111.1,
       "pct": 3.06,
       "amount": 20376653734.0,
-      "turnover": 5.61,
+      "turnover": 4.88,
       "open": 5925.39,
       "preClose": 5929.86,
       "mainNet": 277809344.0,
@@ -213,7 +212,7 @@
       "price": 918.44,
       "pct": 2.69,
       "amount": 41406831931.0,
-      "turnover": 3.58,
+      "turnover": 3.67,
       "open": 894.94,
       "preClose": 894.35,
       "mainNet": 303781120.0,
@@ -239,7 +238,7 @@
       "price": 380.94,
       "pct": 3.86,
       "amount": 5204443482.0,
-      "turnover": 10.04,
+      "turnover": 10.93,
       "open": 380.69,
       "preClose": 366.78,
       "mainNet": 26678832.0,
@@ -289,7 +288,7 @@
       "price": 4465.0,
       "pct": 2.61,
       "amount": 1932177432.0,
-      "turnover": 3.08,
+      "turnover": 3.03,
       "open": 4376.78,
       "preClose": 4351.58,
       "mainNet": 264857378.0,
@@ -331,7 +330,7 @@
       "price": 3905.64,
       "pct": 3.89,
       "amount": 653507865.0,
-      "turnover": 2.12,
+      "turnover": 4.22,
       "open": 3795.72,
       "preClose": 3759.43,
       "mainNet": 38482655.0,
@@ -377,7 +376,7 @@
       "price": 949.54,
       "pct": 2.81,
       "amount": 452006593.0,
-      "turnover": 13.35,
+      "turnover": 3.01,
       "open": 929.17,
       "preClose": 923.55,
       "mainNet": 115648127.0,
@@ -404,19 +403,19 @@
     },
     {
       "source": "Yicai",
-      "title": "超八成消费基金月内收红，年末资金站在赛道轮换路口消费板块重回牌桌，压在箱底的白酒股，似乎又香了。  46分钟前",
+      "title": "超八成消费基金月内收红，年末资金站在赛道轮换路口消费板块重回牌桌，压在箱底的白酒股，似乎又香了。  53分钟前",
       "url": "https://www.yicai.com/news/103495516.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "2026年A股IPO：长鑫科技领衔硬科技上市潮，新股首日零破发打新高光年份  48分钟前",
+      "title": "2026年A股IPO：长鑫科技领衔硬科技上市潮，新股首日零破发打新高光年份  55分钟前",
       "url": "https://www.yicai.com/news/103495633.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "“上海金”十年，人民币黄金资产走向全球配置中国黄金市场经过十年发展，已成为全球重要的定价基准之一。  53分钟前",
+      "title": "“上海金”十年，人民币黄金资产走向全球配置中国黄金市场经过十年发展，已成为全球重要的定价基准之一。  1小时前",
       "url": "https://www.yicai.com/news/103495645.html",
       "time": ""
     },
