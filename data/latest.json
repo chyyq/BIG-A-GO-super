@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T15:24:49.591508+08:00",
+    "generatedAt": "2026-12-17T15:35:42.205835+08:00",
     "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,7 +12,7 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
         "note": "Quote snapshot and daily K-line history OK"
       },
       {
@@ -24,14 +24,14 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
@@ -46,9 +46,11 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 74.17
+    "runtimeSeconds": 100.66
   },
   "market": {
     "recommendationCount": 0,
@@ -64,11 +66,11 @@
         "available": true,
         "level": "STABLE",
         "gatePassed": true,
-        "score": 4,
-        "averageReturnPct": -0.37,
-        "averagePositiveDays": 3.0,
-        "risingIndexCount": 1,
-        "aboveMa5IndexCount": 2,
+        "score": 3,
+        "averageReturnPct": -0.84,
+        "averagePositiveDays": 2.0,
+        "risingIndexCount": 0,
+        "aboveMa5IndexCount": 1,
         "indexes": {
           "shanghai": {
             "available": true,
@@ -83,16 +85,8 @@
             "closeAboveMa5": true
           },
           "shenzhen": {
-            "available": true,
-            "sampleCount": 5,
-            "from": "2026-12-10",
-            "to": "2026-12-16",
-            "returnPct": 0.1,
-            "positiveDays": 4,
-            "ma5": 10761.28,
-            "previousMa5": 10733.53,
-            "ma5Rising": true,
-            "closeAboveMa5": true
+            "available": false,
+            "sampleCount": 0
           }
         }
       },
@@ -159,7 +153,7 @@
       "price": 6111.1,
       "pct": 3.06,
       "amount": 20376653734.0,
-      "turnover": 5.61,
+      "turnover": 4.94,
       "open": 5925.39,
       "preClose": 5929.86,
       "mainNet": 277809344.0,
@@ -207,7 +201,7 @@
       "price": 918.44,
       "pct": 2.69,
       "amount": 41406831931.0,
-      "turnover": 3.58,
+      "turnover": 3.67,
       "open": 894.94,
       "preClose": 894.35,
       "mainNet": 303781120.0,
@@ -231,7 +225,7 @@
       "price": 4465.0,
       "pct": 2.61,
       "amount": 1932177432.0,
-      "turnover": 3.08,
+      "turnover": 3.03,
       "open": 4376.78,
       "preClose": 4351.58,
       "mainNet": 264857378.0,
@@ -296,7 +290,7 @@
       "price": 380.94,
       "pct": 3.86,
       "amount": 5204443482.0,
-      "turnover": 10.04,
+      "turnover": 10.93,
       "open": 380.69,
       "preClose": 366.78,
       "mainNet": 26678832.0,
@@ -385,51 +379,45 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "爆买长鑫科技之后 A股知名“牛散夫妻档”又大买沐曦股份 两笔持仓市值已达12亿元",
-      "url": "https://finance.eastmoney.com/a/202612173957234482.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "努力稳住房地产市场 全国多地拟适时研究出台支持政策",
-      "url": "https://finance.eastmoney.com/a/202612173957763092.html",
+      "source": "Yicai",
+      "title": "连板股追踪丨A股今日共50只个股涨停 电科芯片3连板一图速览今日连板股&gt;&gt;  11分钟前",
+      "url": "https://www.yicai.com/news/103495061.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "source": "Yicai",
+      "title": "收盘｜上证指数跌0.17% 消费电子板块走高全市场超2700只个股上涨。  20分钟前",
+      "url": "https://www.yicai.com/news/103495012.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
-      "url": "https://topic.eastmoney.com/detail/hsbjysjqnzq.html",
+      "source": "Yicai",
+      "title": "美债关键指标再度闪灯！市场此次并未恐慌，美联储超调风险几何？2027年美债利率或高位震荡，而下半年可能有下行空间，美债配置机会或值得关注。  21分钟前",
+      "url": "https://www.yicai.com/news/103494988.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "把脉2027年A股：定价逻辑转向盈利兑现，结构性行情下均衡配置成共识",
-      "url": "https://finance.eastmoney.com/a/202612173957850420.html",
+      "source": "Yicai",
+      "title": "以主动信用管理夯实离岸人民币资产市场如何防止二级市场的交易失衡演变为一级市场的融资收缩，同时不模糊政府与企业各自的偿债边界？  26分钟前",
+      "url": "https://www.yicai.com/news/103494977.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "A股三大指数涨跌不一 成交额不足1.4万亿 消费电子板块领涨",
-      "url": "https://finance.eastmoney.com/a/202612173957884169.html",
+      "source": "Yicai",
+      "title": "新华时评｜努力稳住房地产市场，这个“稳”字怎么看稳市场与促转型互为条件、不可偏废，必须更好统筹兼顾、一体谋划推进。  4小时前",
+      "url": "https://www.yicai.com/news/103494572.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "source": "Yicai",
+      "title": "A股四大指数集体高开，光刻机、存储芯片等板块走强市场逾3300股上涨。  6小时前",
+      "url": "https://www.yicai.com/news/103494367.html",
       "time": ""
     }
   ]
