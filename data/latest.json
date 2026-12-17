@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T19:51:39.834123+08:00",
+    "generatedAt": "2026-12-17T19:53:50.815369+08:00",
     "tradingDate": "2026-12-17",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -37,7 +37,7 @@
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 43.88
+    "runtimeSeconds": 36.47
   },
   "market": {
     "recommendationCount": 0,
@@ -160,7 +160,7 @@
       "price": 6111.1,
       "pct": 3.06,
       "amount": 20376653734.0,
-      "turnover": 4.94,
+      "turnover": 4.88,
       "open": 5925.39,
       "preClose": 5929.86,
       "mainNet": 277809344.0,
@@ -330,7 +330,7 @@
       "price": 3905.64,
       "pct": 3.89,
       "amount": 653507865.0,
-      "turnover": 2.12,
+      "turnover": 4.22,
       "open": 3795.72,
       "preClose": 3759.43,
       "mainNet": 38482655.0,
@@ -376,7 +376,7 @@
       "price": 949.54,
       "pct": 2.81,
       "amount": 452006593.0,
-      "turnover": 13.35,
+      "turnover": 3.01,
       "open": 929.17,
       "preClose": 923.55,
       "mainNet": 115648127.0,
@@ -396,51 +396,51 @@
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "爆买长鑫科技之后 A股知名“牛散夫妻档”又大买沐曦股份 两笔持仓市值已达12亿元",
+      "url": "https://finance.eastmoney.com/a/202612173957234482.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "A股三大指数涨跌不一 成交额不足1.4万亿 消费电子板块领涨",
+      "url": "https://finance.eastmoney.com/a/202612173957884169.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "努力稳住房地产市场 全国多地拟适时研究出台支持政策",
+      "url": "https://finance.eastmoney.com/a/202612173957763092.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
+      "url": "https://topic.eastmoney.com/detail/hsbjysjqnzq.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "中兴终端架构调整，手机业务走向市场化独立运作中兴通讯已启动终端业务架构调整，明确子公司申启纪元实施独立经营和市场化运作。  4分钟前",
-      "url": "https://www.yicai.com/news/103495537.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "失意中国市场，K-beauty“西进”押注北美近年来韩国化妆品全球出口持续增长，欧美市场正在成为新的增长引擎。  23分钟前",
-      "url": "https://www.yicai.com/news/103495477.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "长安汽车：暂缓阿维塔10%股权转让这一结果与此前一周的市场预期形成转折。  33分钟前",
-      "url": "https://www.yicai.com/news/103495469.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "连板股追踪丨A股今日共50只个股涨停 电科芯片3连板一图速览今日连板股&gt;&gt;  4小时前",
-      "url": "https://www.yicai.com/news/103495061.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "收盘｜上证指数跌0.17% 消费电子板块走高全市场超2700只个股上涨。  4小时前",
-      "url": "https://www.yicai.com/news/103495012.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "美债关键指标再度闪灯！市场此次并未恐慌，美联储超调风险几何？2027年美债利率或高位震荡，而下半年可能有下行空间，美债配置机会或值得关注。  4小时前",
-      "url": "https://www.yicai.com/news/103494988.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "以主动信用管理夯实离岸人民币资产市场如何防止二级市场的交易失衡演变为一级市场的融资收缩，同时不模糊政府与企业各自的偿债边界？  4小时前",
-      "url": "https://www.yicai.com/news/103494977.html",
       "time": ""
     }
   ]
