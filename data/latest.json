@@ -1,48 +1,63 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-17T15:40:08.540032+08:00",
+    "generatedAt": "2026-12-17T15:43:04.682050+08:00",
     "tradingDate": "2026-12-17",
-    "mode": "cached-fallback",
+    "mode": "fast-snapshot",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
       {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
-      {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A3&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
+        "note": "OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
         "url": "https://www.yicai.com/news/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 31.91
+    "runtimeSeconds": 120.18
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 12,
+    "qualifiedBoardCount": 0,
     "monitor": {
       "emotionScore": 50,
       "marketGateScore": 0,
@@ -75,7 +90,8 @@
             "available": false,
             "sampleCount": 0
           }
-        }
+        },
+        "cached": true
       },
       "limitUpCount": null,
       "limitDownCount": null,
@@ -188,7 +204,7 @@
       "price": 918.44,
       "pct": 2.69,
       "amount": 41406831931.0,
-      "turnover": 3.67,
+      "turnover": 3.58,
       "open": 894.94,
       "preClose": 894.35,
       "mainNet": 303781120.0,
@@ -277,7 +293,7 @@
       "price": 380.94,
       "pct": 3.86,
       "amount": 5204443482.0,
-      "turnover": 10.93,
+      "turnover": 10.04,
       "open": 380.69,
       "preClose": 366.78,
       "mainNet": 26678832.0,
@@ -373,25 +389,25 @@
     },
     {
       "source": "Yicai",
-      "title": "连板股追踪丨A股今日共50只个股涨停 电科芯片3连板一图速览今日连板股&gt;&gt;  11分钟前",
+      "title": "连板股追踪丨A股今日共50只个股涨停 电科芯片3连板一图速览今日连板股&gt;&gt;  19分钟前",
       "url": "https://www.yicai.com/news/103495061.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "收盘｜上证指数跌0.17% 消费电子板块走高全市场超2700只个股上涨。  20分钟前",
+      "title": "收盘｜上证指数跌0.17% 消费电子板块走高全市场超2700只个股上涨。  28分钟前",
       "url": "https://www.yicai.com/news/103495012.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "美债关键指标再度闪灯！市场此次并未恐慌，美联储超调风险几何？2027年美债利率或高位震荡，而下半年可能有下行空间，美债配置机会或值得关注。  21分钟前",
+      "title": "美债关键指标再度闪灯！市场此次并未恐慌，美联储超调风险几何？2027年美债利率或高位震荡，而下半年可能有下行空间，美债配置机会或值得关注。  29分钟前",
       "url": "https://www.yicai.com/news/103494988.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "以主动信用管理夯实离岸人民币资产市场如何防止二级市场的交易失衡演变为一级市场的融资收缩，同时不模糊政府与企业各自的偿债边界？  26分钟前",
+      "title": "以主动信用管理夯实离岸人民币资产市场如何防止二级市场的交易失衡演变为一级市场的融资收缩，同时不模糊政府与企业各自的偿债边界？  34分钟前",
       "url": "https://www.yicai.com/news/103494977.html",
       "time": ""
     },
