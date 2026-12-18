@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-18T20:29:45.876747+08:00",
+    "generatedAt": "2026-12-18T20:46:24.312930+08:00",
     "tradingDate": "2026-12-18",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 76.44
+    "runtimeSeconds": 47.82
   },
   "market": {
     "recommendationCount": 0,
@@ -105,7 +105,7 @@
       "price": 392.09,
       "pct": 2.93,
       "amount": 14443604971.0,
-      "turnover": 30.63,
+      "turnover": 14.9,
       "open": 399.66,
       "preClose": 380.94,
       "mainNet": -1132488624.0,
@@ -131,7 +131,7 @@
       "price": 444.1,
       "pct": 1.97,
       "amount": 47375771631.0,
-      "turnover": 12.62,
+      "turnover": 12.32,
       "open": 449.95,
       "preClose": 435.54,
       "mainNet": -2007881216.0,
@@ -232,7 +232,7 @@
       "price": 107.22,
       "pct": 1.95,
       "amount": 10661128039.0,
-      "turnover": 20.93,
+      "turnover": 24.27,
       "open": 107.93,
       "preClose": 105.17,
       "mainNet": -1074058640.0,
@@ -277,7 +277,7 @@
       "price": 468.28,
       "pct": 1.9,
       "amount": 45505274294.0,
-      "turnover": 12.09,
+      "turnover": 13.62,
       "open": 473.73,
       "preClose": 459.54,
       "mainNet": -1870271744.0,
@@ -298,7 +298,7 @@
       "price": 71164.43,
       "pct": 4.97,
       "amount": 4119194569.0,
-      "turnover": 17.8,
+      "turnover": 17.59,
       "open": 72287.81,
       "preClose": 67792.46,
       "mainNet": -293499632.0,
@@ -386,42 +386,6 @@
   ],
   "recommendations": [],
   "news": [
-    {
-      "source": "Eastmoney News",
-      "title": "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
-      "url": "https://finance.eastmoney.com/a/202612183958336379.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "沪指震荡整理 深成指与创业板指高开低走 海南自贸概念掀涨停潮",
-      "url": "https://finance.eastmoney.com/a/202612183958975757.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
-      "url": "https://topic.eastmoney.com/detail/hsbjysjqnzq.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
     {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
