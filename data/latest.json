@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-18T15:01:21.657006+08:00",
+    "generatedAt": "2026-12-18T15:07:17.369212+08:00",
     "tradingDate": "2026-12-18",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,7 +12,7 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1563%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=240&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A90%2Bt%3A2&fields=f12%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf62",
         "note": "OK"
       },
       {
@@ -46,13 +46,15 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 99.54
+    "runtimeSeconds": 128.66
   },
   "market": {
     "recommendationCount": 0,
@@ -101,31 +103,6 @@
   },
   "boards": [
     {
-      "code": "BK1509",
-      "name": "水产饲料",
-      "kind": "Industry board",
-      "price": 5206.87,
-      "pct": 5.1,
-      "amount": 765496427.0,
-      "turnover": 2.33,
-      "open": 4957.51,
-      "preClose": 4954.32,
-      "mainNet": 137540185.0,
-      "rank": 1,
-      "passed": 3,
-      "qualified": false,
-      "score": 66.85,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Leaders have follow-through support"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 2,
-      "bigUpCount": 2
-    },
-    {
       "code": "BK1329",
       "name": "集成电路制造",
       "kind": "Industry board",
@@ -159,7 +136,7 @@
       "turnover": 1.21,
       "open": 2173.36,
       "preClose": 2167.0,
-      "mainNet": 1041684544.0,
+      "mainNet": 1041684528.0,
       "rank": 9,
       "passed": 2,
       "qualified": false,
@@ -216,6 +193,29 @@
       "bigUpCount": 0
     },
     {
+      "code": "BK1509",
+      "name": "水产饲料",
+      "kind": "Industry board",
+      "price": 5206.87,
+      "pct": 5.1,
+      "amount": 765496427.0,
+      "turnover": 2.33,
+      "open": 4957.51,
+      "preClose": 4954.32,
+      "mainNet": 137540185.0,
+      "rank": 1,
+      "passed": 1,
+      "qualified": false,
+      "score": 34.05,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 0,
+      "bigUpCount": 0
+    },
+    {
       "code": "BK1563",
       "name": "自然景区",
       "kind": "Industry board",
@@ -235,8 +235,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 2
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1546",
@@ -387,12 +387,6 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "A股三大指数涨跌不一 成交额不足1.4万亿 消费电子板块领涨",
-      "url": "https://finance.eastmoney.com/a/202612173957884169.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
       "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
       "url": "https://finance.eastmoney.com/a/202610233906672760.html",
       "time": ""
@@ -413,6 +407,12 @@
       "source": "Eastmoney News",
       "title": "消费板块投资“以红利为盾，以增长为矛”——访朱雀基金王一昊",
       "url": "https://finance.eastmoney.com/a/202612183958919083.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪指震荡整理 深成指与创业板指高开低走 海南自贸概念掀涨停潮",
+      "url": "https://finance.eastmoney.com/a/202612183958975757.html",
       "time": ""
     },
     {
