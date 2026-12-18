@@ -1,87 +1,85 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-18T21:25:25.368337+08:00",
-    "tradingDate": "2026-12-18",
-    "mode": "cached-fallback",
+    "generatedAt": "2026-12-19T01:30:09.372977+08:00",
+    "tradingDate": "2026-12-19",
+    "mode": "fast-snapshot",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
       {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
-      {
         "name": "Eastmoney",
         "ok": true,
         "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Quote snapshot and daily K-line history OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
         "url": "https://www.yicai.com/news/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       }
     ],
-    "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
-    ],
-    "runtimeSeconds": 25.87
+    "errors": [],
+    "runtimeSeconds": 56.42
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 12,
+    "qualifiedBoardCount": 2,
     "monitor": {
       "emotionScore": 64,
       "marketGateScore": 3,
       "marketGatePassed": true,
       "hardVeto": false,
-      "riskLevel": "NORMAL",
+      "riskLevel": "CAUTION",
       "dailyStress": true,
       "emergencyVeto": false,
       "fiveDayTrend": {
         "available": true,
-        "level": "RISING",
+        "level": "STABLE",
         "gatePassed": true,
-        "score": 5,
-        "averageReturnPct": 0.43,
-        "averagePositiveDays": 2.5,
+        "score": 4,
+        "averageReturnPct": -0.29,
+        "averagePositiveDays": 3.0,
         "risingIndexCount": 1,
         "aboveMa5IndexCount": 2,
         "indexes": {
           "shanghai": {
             "available": true,
             "sampleCount": 5,
-            "from": "2026-12-11",
-            "to": "2026-12-17",
-            "returnPct": -0.36,
-            "positiveDays": 1,
-            "ma5": 3625.49,
-            "previousMa5": 3632.82,
+            "from": "2026-12-14",
+            "to": "2026-12-18",
+            "returnPct": -0.35,
+            "positiveDays": 2,
+            "ma5": 3623.61,
+            "previousMa5": 3625.49,
             "ma5Rising": false,
             "closeAboveMa5": true
           },
           "shenzhen": {
             "available": true,
             "sampleCount": 5,
-            "from": "2026-12-11",
-            "to": "2026-12-17",
-            "returnPct": 1.21,
+            "from": "2026-12-14",
+            "to": "2026-12-18",
+            "returnPct": -0.24,
             "positiveDays": 4,
-            "ma5": 10764.91,
-            "previousMa5": 10761.28,
+            "ma5": 10772.54,
+            "previousMa5": 10764.91,
             "ma5Rising": true,
             "closeAboveMa5": true
           }
@@ -107,7 +105,7 @@
       "price": 392.09,
       "pct": 2.93,
       "amount": 14443604971.0,
-      "turnover": 33.34,
+      "turnover": 30.63,
       "open": 399.66,
       "preClose": 380.94,
       "mainNet": -1132488624.0,
@@ -133,7 +131,7 @@
       "price": 444.1,
       "pct": 1.97,
       "amount": 47375771631.0,
-      "turnover": 14.06,
+      "turnover": 12.62,
       "open": 449.95,
       "preClose": 435.54,
       "mainNet": -2007881216.0,
@@ -234,7 +232,7 @@
       "price": 107.22,
       "pct": 1.95,
       "amount": 10661128039.0,
-      "turnover": 38.92,
+      "turnover": 20.93,
       "open": 107.93,
       "preClose": 105.17,
       "mainNet": -1074058640.0,
@@ -279,7 +277,7 @@
       "price": 468.28,
       "pct": 1.9,
       "amount": 45505274294.0,
-      "turnover": 17.69,
+      "turnover": 12.09,
       "open": 473.73,
       "preClose": 459.54,
       "mainNet": -1870271744.0,
@@ -300,7 +298,7 @@
       "price": 71164.43,
       "pct": 4.97,
       "amount": 4119194569.0,
-      "turnover": 20.92,
+      "turnover": 17.8,
       "open": 72287.81,
       "preClose": 67792.46,
       "mainNet": -293499632.0,
@@ -389,9 +387,51 @@
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "全球市场：纳指涨超4% 费城半导体指数涨逾8% 英伟达涨超11%",
+      "url": "https://finance.eastmoney.com/a/202612183958336379.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪指震荡整理 深成指与创业板指高开低走 海南自贸概念掀涨停潮",
+      "url": "https://finance.eastmoney.com/a/202612183958975757.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪深北交易所：加强逆周期调节 积极推动中长期资金入市",
+      "url": "https://topic.eastmoney.com/detail/hsbjysjqnzq.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "宇通客车拟收购宇通商用车，新能源卡车业务将并入上市公司宇通客车拟以6.82亿元自有资金收购控股股东宇通集团所持宇通商用车100%股权。  昨天 23:14",
+      "url": "https://www.yicai.com/news/103497776.html",
       "time": ""
     }
   ]
