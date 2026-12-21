@@ -1,9 +1,9 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-22T04:54:52.783276+08:00",
+    "generatedAt": "2026-12-22T06:48:45.844860+08:00",
     "tradingDate": "2026-12-22",
-    "mode": "fast-snapshot",
+    "mode": "overnight-reset",
     "activeStrategies": [],
     "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
