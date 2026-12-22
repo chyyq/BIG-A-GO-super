@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-22T22:01:11.849852+08:00",
+    "generatedAt": "2026-12-22T22:27:11.102353+08:00",
     "tradingDate": "2026-12-22",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 45.1
+    "runtimeSeconds": 48.43
   },
   "market": {
     "recommendationCount": 0,
@@ -130,7 +130,7 @@
       "price": 433.08,
       "pct": 3.85,
       "amount": 15324843161.0,
-      "turnover": 22.42,
+      "turnover": 12.04,
       "open": 442.53,
       "preClose": 417.02,
       "mainNet": -914320144.0,
@@ -295,7 +295,7 @@
       "price": 118.65,
       "pct": 4.39,
       "amount": 6961075342.0,
-      "turnover": 14.95,
+      "turnover": 9.49,
       "open": 118.64,
       "preClose": 113.66,
       "mainNet": -176111216.0,
@@ -415,7 +415,7 @@
     },
     {
       "source": "Yicai",
-      "title": "未来20·A股上市公司企业家代表交流会顺利举办嘉定正加快构建现代化产业体系，壮大“3+3+1”重点产业集群。  24分钟前",
+      "title": "未来20·A股上市公司企业家代表交流会顺利举办嘉定正加快构建现代化产业体系，壮大“3+3+1”重点产业集群。  51分钟前",
       "url": "https://www.yicai.com/news/103502181.html",
       "time": ""
     },
