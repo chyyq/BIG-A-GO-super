@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-22T15:51:17.883355+08:00",
+    "generatedAt": "2026-12-22T15:54:27.813142+08:00",
     "tradingDate": "2026-12-22",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -34,30 +34,21 @@
         "note": "Optional news source OK"
       }
     ],
-    "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
-    ],
-    "runtimeSeconds": 105.64
+    "errors": [],
+    "runtimeSeconds": 40.88
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
     "qualifiedBoardCount": 0,
     "monitor": {
-      "emotionScore": 50,
-      "marketGateScore": 0,
+      "emotionScore": 64,
+      "marketGateScore": 3,
       "marketGatePassed": true,
       "hardVeto": false,
-      "riskLevel": "CAUTION",
+      "riskLevel": "NORMAL",
+      "dailyStress": true,
+      "emergencyVeto": false,
       "fiveDayTrend": {
         "available": true,
         "level": "RISING",
@@ -94,13 +85,144 @@
           }
         }
       },
-      "limitUpCount": null,
-      "limitDownCount": null,
-      "brokenBoardRate": null,
-      "note": "Market monitor fell back to board strength."
+      "limitUpCount": 49,
+      "limitDownCount": 30,
+      "bigDownCount": 100,
+      "limitTouchCount": 69,
+      "brokenBoardCount": 20,
+      "brokenBoardRate": 0.29,
+      "breadthSampleSize": 200,
+      "breadthMethod": "top-100 plus bottom-100 movers",
+      "topBoardPct": 4.19,
+      "note": "Five-day index trend controls normal closure; a single weak day becomes CAUTION unless emergency stress is reached."
     }
   },
   "boards": [
+    {
+      "code": "BK1583",
+      "name": "零食",
+      "kind": "Industry board",
+      "price": 1926.65,
+      "pct": 4.19,
+      "amount": 2477433215.0,
+      "turnover": 6.56,
+      "open": 1852.21,
+      "preClose": 1849.19,
+      "mainNet": 169563558.0,
+      "rank": 3,
+      "passed": 3,
+      "qualified": false,
+      "score": 66.15,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 2,
+      "bigUpCount": 3
+    },
+    {
+      "code": "BK1051",
+      "name": "昨日连板_含一字",
+      "kind": "Concept board",
+      "price": 433.08,
+      "pct": 3.85,
+      "amount": 15324843161.0,
+      "turnover": 22.42,
+      "open": 442.53,
+      "preClose": 417.02,
+      "mainNet": -914320144.0,
+      "rank": 4,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.8,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": 1.06,
+      "limitUpCount": 4,
+      "bigUpCount": 5
+    },
+    {
+      "code": "BK1281",
+      "name": "休闲食品",
+      "kind": "Industry board",
+      "price": 2070.32,
+      "pct": 2.55,
+      "amount": 3982726514.0,
+      "turnover": 4.08,
+      "open": 2020.43,
+      "preClose": 2018.81,
+      "mainNet": 183051273.0,
+      "rank": 6,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.1,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 2,
+      "bigUpCount": 3
+    },
+    {
+      "code": "BK1576",
+      "name": "调味发酵品Ⅲ",
+      "kind": "Industry board",
+      "price": 4928.43,
+      "pct": 1.76,
+      "amount": 3126935596.0,
+      "turnover": 1.53,
+      "open": 4832.76,
+      "preClose": 4843.12,
+      "mainNet": 77233608.0,
+      "rank": 9,
+      "passed": 3,
+      "qualified": false,
+      "score": 64.05,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 2,
+      "bigUpCount": 2
+    },
+    {
+      "code": "BK1278",
+      "name": "调味发酵品Ⅱ",
+      "kind": "Industry board",
+      "price": 4928.43,
+      "pct": 1.76,
+      "amount": 3126935596.0,
+      "turnover": 1.53,
+      "open": 4832.76,
+      "preClose": 4843.12,
+      "mainNet": 77233608.0,
+      "rank": 10,
+      "passed": 3,
+      "qualified": false,
+      "score": 63.7,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 2,
+      "bigUpCount": 2
+    },
     {
       "code": "BK1575",
       "name": "白酒Ⅲ",
@@ -190,52 +312,6 @@
       "bigUpCount": 2
     },
     {
-      "code": "BK1583",
-      "name": "零食",
-      "kind": "Industry board",
-      "price": 1926.65,
-      "pct": 4.19,
-      "amount": 2477433215.0,
-      "turnover": 6.56,
-      "open": 1852.21,
-      "preClose": 1849.19,
-      "mainNet": 169563558.0,
-      "rank": 3,
-      "passed": 1,
-      "qualified": false,
-      "score": 33.35,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1051",
-      "name": "昨日连板_含一字",
-      "kind": "Concept board",
-      "price": 433.08,
-      "pct": 3.85,
-      "amount": 15324843161.0,
-      "turnover": 22.42,
-      "open": 442.53,
-      "preClose": 417.02,
-      "mainNet": -914320144.0,
-      "rank": 4,
-      "passed": 1,
-      "qualified": false,
-      "score": 33.0,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": 1.06,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
       "code": "BK1626",
       "name": "稀土",
       "kind": "Industry board",
@@ -250,29 +326,6 @@
       "passed": 1,
       "qualified": false,
       "score": 32.65,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1281",
-      "name": "休闲食品",
-      "kind": "Industry board",
-      "price": 2070.32,
-      "pct": 2.55,
-      "amount": 3982726514.0,
-      "turnover": 4.08,
-      "open": 2020.43,
-      "preClose": 2018.81,
-      "mainNet": 183051273.0,
-      "rank": 6,
-      "passed": 1,
-      "qualified": false,
-      "score": 32.3,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive"
       ],
@@ -324,54 +377,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1576",
-      "name": "调味发酵品Ⅲ",
-      "kind": "Industry board",
-      "price": 4928.43,
-      "pct": 1.76,
-      "amount": 3126935596.0,
-      "turnover": 1.53,
-      "open": 4832.76,
-      "preClose": 4843.12,
-      "mainNet": 77233608.0,
-      "rank": 9,
-      "passed": 1,
-      "qualified": false,
-      "score": 31.25,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1278",
-      "name": "调味发酵品Ⅱ",
-      "kind": "Industry board",
-      "price": 4928.43,
-      "pct": 1.76,
-      "amount": 3126935596.0,
-      "turnover": 1.53,
-      "open": 4832.76,
-      "preClose": 4843.12,
-      "mainNet": 77233608.0,
-      "rank": 10,
-      "passed": 1,
-      "qualified": false,
-      "score": 30.9,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 1
     }
   ],
   "recommendations": [],
