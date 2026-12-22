@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-22T22:27:11.102353+08:00",
+    "generatedAt": "2026-12-22T22:30:56.560852+08:00",
     "tradingDate": "2026-12-22",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 48.43
+    "runtimeSeconds": 41.93
   },
   "market": {
     "recommendationCount": 0,
@@ -130,7 +130,7 @@
       "price": 433.08,
       "pct": 3.85,
       "amount": 15324843161.0,
-      "turnover": 12.04,
+      "turnover": 26.78,
       "open": 442.53,
       "preClose": 417.02,
       "mainNet": -914320144.0,
@@ -295,7 +295,7 @@
       "price": 118.65,
       "pct": 4.39,
       "amount": 6961075342.0,
-      "turnover": 9.49,
+      "turnover": 24.39,
       "open": 118.64,
       "preClose": 113.66,
       "mainNet": -176111216.0,
@@ -383,30 +383,6 @@
   ],
   "recommendations": [],
   "news": [
-    {
-      "source": "Eastmoney News",
-      "title": "A股三大指数集体收跌 稀土与白酒板块逆市走强",
-      "url": "https://finance.eastmoney.com/a/202612223961214660.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
     {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
