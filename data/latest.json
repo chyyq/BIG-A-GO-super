@@ -1,89 +1,89 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-22T22:39:32.994113+08:00",
-    "tradingDate": "2026-12-22",
-    "mode": "cached-fallback",
+    "generatedAt": "2026-12-23T02:56:24.500237+08:00",
+    "tradingDate": "2026-12-23",
+    "mode": "fast-snapshot",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
       {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
-      {
         "name": "Eastmoney",
         "ok": true,
         "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Quote snapshot and daily K-line history OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
         "url": "https://www.yicai.com/news/",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
+      "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 30.95
+    "runtimeSeconds": 31.26
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 12,
+    "qualifiedBoardCount": 0,
     "monitor": {
       "emotionScore": 64,
       "marketGateScore": 3,
-      "marketGatePassed": true,
-      "hardVeto": false,
-      "riskLevel": "NORMAL",
+      "marketGatePassed": false,
+      "hardVeto": true,
+      "riskLevel": "RISK_OFF",
       "dailyStress": true,
       "emergencyVeto": false,
       "fiveDayTrend": {
         "available": true,
-        "level": "RISING",
-        "gatePassed": true,
-        "score": 5,
-        "averageReturnPct": 0.24,
-        "averagePositiveDays": 3.0,
-        "risingIndexCount": 1,
-        "aboveMa5IndexCount": 2,
+        "level": "FALLING",
+        "gatePassed": false,
+        "score": 2,
+        "averageReturnPct": -1.12,
+        "averagePositiveDays": 2.5,
+        "risingIndexCount": 0,
+        "aboveMa5IndexCount": 1,
         "indexes": {
           "shanghai": {
             "available": true,
             "sampleCount": 5,
-            "from": "2026-12-15",
-            "to": "2026-12-21",
-            "returnPct": -0.09,
+            "from": "2026-12-16",
+            "to": "2026-12-22",
+            "returnPct": -0.53,
             "positiveDays": 2,
-            "ma5": 3621.95,
-            "previousMa5": 3623.61,
+            "ma5": 3617.05,
+            "previousMa5": 3621.95,
             "ma5Rising": false,
             "closeAboveMa5": true
           },
           "shenzhen": {
             "available": true,
             "sampleCount": 5,
-            "from": "2026-12-15",
-            "to": "2026-12-21",
-            "returnPct": 0.57,
-            "positiveDays": 4,
-            "ma5": 10789.37,
-            "previousMa5": 10772.54,
-            "ma5Rising": true,
-            "closeAboveMa5": true
+            "from": "2026-12-16",
+            "to": "2026-12-22",
+            "returnPct": -1.71,
+            "positiveDays": 3,
+            "ma5": 10759.27,
+            "previousMa5": 10789.37,
+            "ma5Rising": false,
+            "closeAboveMa5": false
           }
         }
       },
@@ -132,7 +132,7 @@
       "price": 433.08,
       "pct": 3.85,
       "amount": 15324843161.0,
-      "turnover": 26.78,
+      "turnover": 22.42,
       "open": 442.53,
       "preClose": 417.02,
       "mainNet": -914320144.0,
@@ -297,7 +297,7 @@
       "price": 118.65,
       "pct": 4.39,
       "amount": 6961075342.0,
-      "turnover": 24.39,
+      "turnover": 14.95,
       "open": 118.64,
       "preClose": 113.66,
       "mainNet": -176111216.0,
@@ -393,13 +393,19 @@
     },
     {
       "source": "Yicai",
-      "title": "未来20·A股上市公司企业家代表交流会顺利举办嘉定正加快构建现代化产业体系，壮大“3+3+1”重点产业集群。  51分钟前",
+      "title": "未来20·2026 A股上市公司成长力年会：从价值发现迈向生态赋能，共探穿越周期新路径  昨天 23:46",
+      "url": "https://www.yicai.com/news/103502293.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "未来20·A股上市公司企业家代表交流会顺利举办嘉定正加快构建现代化产业体系，壮大“3+3+1”重点产业集群。  昨天 21:35",
       "url": "https://www.yicai.com/news/103502181.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "从数倍暴涨到“A字”回撤，存储板块明年或将结构性分化从 &#34;印钞机&#34;行情到“A字”估值回撤  1小时前",
+      "title": "从数倍暴涨到“A字”回撤，存储板块明年或将结构性分化从 &#34;印钞机&#34;行情到“A字”估值回撤  昨天 20:45",
       "url": "https://www.yicai.com/news/103502068.html",
       "time": ""
     }
