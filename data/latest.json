@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-23T15:46:56.173958+08:00",
+    "generatedAt": "2026-12-23T15:48:02.878342+08:00",
     "tradingDate": "2026-12-23",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -19,7 +19,7 @@
         "name": "Eastmoney News",
         "ok": true,
         "url": "https://finance.eastmoney.com/a/cjjsp.html",
-        "note": "Optional news source skipped; quote data is unaffected."
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
@@ -38,10 +38,9 @@
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
-      "Eastmoney News news skipped: The read operation timed out"
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 43.1
+    "runtimeSeconds": 44.95
   },
   "market": {
     "recommendationCount": 0,
@@ -381,6 +380,36 @@
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "稳市资金托底力度有多大？宽基ETF放量50% 连续14天净流入",
+      "url": "https://finance.eastmoney.com/a/202612233962137794.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "A股三大指数收跌 成交额仅1.32万亿 银行与保险板块逆市上涨",
+      "url": "https://finance.eastmoney.com/a/202612233962261155.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "连板股追踪丨A股今日共35只个股涨停 这只人形机器人股5连板人形机器人概念股粤宏远A收获5连板。一图速览今日连板股&gt;&gt;  13分钟前",
       "url": "https://www.yicai.com/news/103503401.html",
@@ -390,30 +419,6 @@
       "source": "Yicai",
       "title": "收盘｜沪指跌0.68% 半导体板块下挫全市场超4800只个股下跌。  27分钟前",
       "url": "https://www.yicai.com/news/103503341.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "多地支持公积金用于装修，二手房成交推动存量装修市场开启有机构预计每年需求约2200万套。  32分钟前",
-      "url": "https://www.yicai.com/news/103503317.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "英伟达结束四连涨，黄仁勋回归后首次访谈尚未挽回市场信心新商业模式待考证，继续面临审查风险。  4小时前",
-      "url": "https://www.yicai.com/news/103502846.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "沪指跌0.29%，油气板块活跃盘面上，稀土永磁概念活跃。  6小时前",
-      "url": "https://www.yicai.com/news/103502653.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "“词元税”要来了？英国焦虑1100亿英镑财政缺口，向AI征税到底难在哪十年后，AI可能给英国公共财政造成相当于英国GDP 3%的资金缺口。  6小时前",
-      "url": "https://www.yicai.com/news/103502465.html",
       "time": ""
     }
   ]
