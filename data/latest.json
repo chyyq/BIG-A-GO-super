@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-23T15:38:48.025085+08:00",
+    "generatedAt": "2026-12-23T15:43:10.971982+08:00",
     "tradingDate": "2026-12-23",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,7 +12,7 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1514%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
         "note": "OK"
       },
       {
@@ -35,33 +35,25 @@
       }
     ],
     "errors": [
-      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
-      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
-      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
-      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 166.75
+    "runtimeSeconds": 39.91
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 0,
+    "qualifiedBoardCount": 1,
     "monitor": {
-      "emotionScore": 50,
-      "marketGateScore": 0,
+      "emotionScore": 64,
+      "marketGateScore": 3,
       "marketGatePassed": true,
       "hardVeto": false,
       "riskLevel": "CAUTION",
+      "dailyStress": true,
+      "emergencyVeto": false,
       "fiveDayTrend": {
         "available": true,
         "level": "STABLE",
@@ -91,13 +83,45 @@
         },
         "cached": true
       },
-      "limitUpCount": null,
-      "limitDownCount": null,
-      "brokenBoardRate": null,
-      "note": "Market monitor fell back to board strength."
+      "limitUpCount": 41,
+      "limitDownCount": 41,
+      "bigDownCount": 100,
+      "limitTouchCount": 56,
+      "brokenBoardCount": 15,
+      "brokenBoardRate": 0.268,
+      "breadthSampleSize": 200,
+      "breadthMethod": "top-100 plus bottom-100 movers",
+      "topBoardPct": 2.25,
+      "note": "Five-day index trend controls normal closure; a single weak day becomes CAUTION unless emergency stress is reached."
     }
   },
   "boards": [
+    {
+      "code": "BK1630",
+      "name": "昨日首板",
+      "kind": "Concept board",
+      "price": 16995.45,
+      "pct": 2.25,
+      "amount": 9886977671.0,
+      "turnover": 9.91,
+      "open": 16947.54,
+      "preClose": 16622.21,
+      "mainNet": -164585280.0,
+      "rank": 5,
+      "passed": 4,
+      "qualified": true,
+      "score": 81.85,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Board amount expands at least 1.30x",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 4,
+      "bigUpCount": 7
+    },
     {
       "code": "BK1645",
       "name": "昨日打二板以上表现",
@@ -124,28 +148,29 @@
       "bigUpCount": 3
     },
     {
-      "code": "BK1630",
-      "name": "昨日首板",
+      "code": "BK1050",
+      "name": "昨日涨停_含一字",
       "kind": "Concept board",
-      "price": 16995.45,
-      "pct": 2.25,
-      "amount": 9886977671.0,
-      "turnover": 9.91,
-      "open": 16947.54,
-      "preClose": 16622.21,
-      "mainNet": -164585280.0,
-      "rank": 5,
-      "passed": 2,
+      "price": 463.98,
+      "pct": 1.41,
+      "amount": 23444876953.0,
+      "turnover": 11.56,
+      "open": 463.12,
+      "preClose": 457.54,
+      "mainNet": -971212640.0,
+      "rank": 9,
+      "passed": 3,
       "qualified": false,
-      "score": 49.05,
+      "score": 64.05,
       "criteria": [
         "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
       ],
       "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "amountRatio": 0.49,
+      "limitUpCount": 6,
+      "bigUpCount": 9
     },
     {
       "code": "BK1609",
@@ -257,7 +282,7 @@
       "continuous": false,
       "amountRatio": null,
       "limitUpCount": 0,
-      "bigUpCount": 0
+      "bigUpCount": 1
     },
     {
       "code": "BK1559",
@@ -279,8 +304,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 1
     },
     {
       "code": "BK1356",
@@ -302,8 +327,8 @@
       ],
       "continuous": false,
       "amountRatio": 1.02,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 1
     },
     {
       "code": "BK1260",
@@ -325,8 +350,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 1
     },
     {
       "code": "BK1347",
@@ -350,67 +375,50 @@
       "amountRatio": null,
       "limitUpCount": 0,
       "bigUpCount": 0
-    },
-    {
-      "code": "BK1050",
-      "name": "昨日涨停_含一字",
-      "kind": "Concept board",
-      "price": 463.98,
-      "pct": 1.41,
-      "amount": 23444876953.0,
-      "turnover": 11.56,
-      "open": 463.12,
-      "preClose": 457.54,
-      "mainNet": -971212640.0,
-      "rank": 9,
-      "passed": 1,
-      "qualified": false,
-      "score": 31.25,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": 0.49,
-      "limitUpCount": 0,
-      "bigUpCount": 0
     }
   ],
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "稳市资金托底力度有多大？宽基ETF放量50% 连续14天净流入",
+      "url": "https://finance.eastmoney.com/a/202612233962137794.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "八年缩水超八成，证券经纪人退潮",
+      "url": "https://finance.eastmoney.com/a/202612233962246582.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "A股三大指数收跌 成交额仅1.32万亿 银行与保险板块逆市上涨",
+      "url": "https://finance.eastmoney.com/a/202612233962261155.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
-      "title": "连板股追踪丨A股今日共35只个股涨停 这只人形机器人股5连板人形机器人概念股粤宏远A收获5连板。一图速览今日连板股&gt;&gt;  7分钟前",
+      "title": "连板股追踪丨A股今日共35只个股涨停 这只人形机器人股5连板人形机器人概念股粤宏远A收获5连板。一图速览今日连板股&gt;&gt;  13分钟前",
       "url": "https://www.yicai.com/news/103503401.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "收盘｜沪指跌0.68% 半导体板块下挫全市场超4800只个股下跌。  21分钟前",
-      "url": "https://www.yicai.com/news/103503341.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "多地支持公积金用于装修，二手房成交推动存量装修市场开启有机构预计每年需求约2200万套。  26分钟前",
-      "url": "https://www.yicai.com/news/103503317.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "英伟达结束四连涨，黄仁勋回归后首次访谈尚未挽回市场信心新商业模式待考证，继续面临审查风险。  4小时前",
-      "url": "https://www.yicai.com/news/103502846.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "沪指跌0.29%，油气板块活跃盘面上，稀土永磁概念活跃。  5小时前",
-      "url": "https://www.yicai.com/news/103502653.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "“词元税”要来了？英国焦虑1100亿英镑财政缺口，向AI征税到底难在哪十年后，AI可能给英国公共财政造成相当于英国GDP 3%的资金缺口。  6小时前",
-      "url": "https://www.yicai.com/news/103502465.html",
       "time": ""
     }
   ]
