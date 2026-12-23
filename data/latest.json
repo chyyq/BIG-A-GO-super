@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-23T15:24:08.112668+08:00",
+    "generatedAt": "2026-12-23T15:38:48.025085+08:00",
     "tradingDate": "2026-12-23",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,8 +12,8 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=1.000001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Quote snapshot and daily K-line history OK"
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1514%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "note": "OK"
       },
       {
         "name": "Eastmoney News",
@@ -35,18 +35,22 @@
       }
     ],
     "errors": [
+      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
+      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
+      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
+      "Eastmoney clist failed: <urlopen error [Errno 101] Network is unreachable>",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 85.82
+    "runtimeSeconds": 166.75
   },
   "market": {
     "recommendationCount": 0,
@@ -84,7 +88,8 @@
             "available": false,
             "sampleCount": 0
           }
-        }
+        },
+        "cached": true
       },
       "limitUpCount": null,
       "limitDownCount": null,
@@ -252,7 +257,7 @@
       "continuous": false,
       "amountRatio": null,
       "limitUpCount": 0,
-      "bigUpCount": 1
+      "bigUpCount": 0
     },
     {
       "code": "BK1559",
@@ -274,8 +279,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 1,
-      "bigUpCount": 1
+      "limitUpCount": 0,
+      "bigUpCount": 0
     },
     {
       "code": "BK1356",
@@ -374,19 +379,25 @@
   "news": [
     {
       "source": "Yicai",
-      "title": "收盘｜沪指跌0.68% 半导体板块下挫全市场超4800只个股下跌。  8分钟前",
+      "title": "连板股追踪丨A股今日共35只个股涨停 这只人形机器人股5连板人形机器人概念股粤宏远A收获5连板。一图速览今日连板股&gt;&gt;  7分钟前",
+      "url": "https://www.yicai.com/news/103503401.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "收盘｜沪指跌0.68% 半导体板块下挫全市场超4800只个股下跌。  21分钟前",
       "url": "https://www.yicai.com/news/103503341.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "多地支持公积金用于装修，二手房成交推动存量装修市场开启有机构预计每年需求约2200万套。  12分钟前",
+      "title": "多地支持公积金用于装修，二手房成交推动存量装修市场开启有机构预计每年需求约2200万套。  26分钟前",
       "url": "https://www.yicai.com/news/103503317.html",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "英伟达结束四连涨，黄仁勋回归后首次访谈尚未挽回市场信心新商业模式待考证，继续面临审查风险。  3小时前",
+      "title": "英伟达结束四连涨，黄仁勋回归后首次访谈尚未挽回市场信心新商业模式待考证，继续面临审查风险。  4小时前",
       "url": "https://www.yicai.com/news/103502846.html",
       "time": ""
     },
