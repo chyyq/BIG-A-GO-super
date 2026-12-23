@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-23T20:44:45.102237+08:00",
+    "generatedAt": "2026-12-23T21:34:04.045395+08:00",
     "tradingDate": "2026-12-23",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -37,7 +37,7 @@
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 36.71
+    "runtimeSeconds": 47.9
   },
   "market": {
     "recommendationCount": 0,
@@ -403,8 +403,14 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "从估值躁动到业绩兑现，A股半导体确定性藏在“强链补链”深处",
-      "url": "https://finance.eastmoney.com/a/202612233962444070.html",
+      "title": "中信证券：美国科技管制持续强化，国产自主进程有望加速",
+      "url": "https://finance.eastmoney.com/a/202612233962547243.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "中金公司缪延亮：AI的竞争也是资本市场的竞争",
+      "url": "https://finance.eastmoney.com/a/202612233962524323.html",
       "time": ""
     },
     {
@@ -415,20 +421,14 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "A股最火的20只股！2026年成交榜出炉",
-      "url": "https://finance.eastmoney.com/a/202612233962406335.html",
+      "title": "美国11月核心PCE价格指数环比增长0.2% 符合市场预期",
+      "url": "https://finance.eastmoney.com/a/202612233962551176.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
       "title": "东方财富证券开户",
       "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
       "time": ""
     }
   ]
