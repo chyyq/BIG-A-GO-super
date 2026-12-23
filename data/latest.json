@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-23T21:50:06.411241+08:00",
+    "generatedAt": "2026-12-23T22:10:11.653704+08:00",
     "tradingDate": "2026-12-23",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -24,20 +24,20 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Optional news/reference source"
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Optional news/reference source"
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 46.7
+    "runtimeSeconds": 56.62
   },
   "market": {
     "recommendationCount": 0,
@@ -107,7 +107,7 @@
       "price": 16995.45,
       "pct": 2.25,
       "amount": 9886977671.0,
-      "turnover": 9.91,
+      "turnover": 1.59,
       "open": 16947.54,
       "preClose": 16622.21,
       "mainNet": -164585280.0,
@@ -133,7 +133,7 @@
       "price": 77371.21,
       "pct": 5.09,
       "amount": 7594112340.0,
-      "turnover": 21.25,
+      "turnover": 21.37,
       "open": 73351.9,
       "preClose": 73622.98,
       "mainNet": -71051456.0,
@@ -158,7 +158,7 @@
       "price": 463.98,
       "pct": 1.41,
       "amount": 23444876953.0,
-      "turnover": 11.56,
+      "turnover": 3.84,
       "open": 463.12,
       "preClose": 457.54,
       "mainNet": -971212640.0,
@@ -384,51 +384,39 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "稳市资金托底力度有多大？宽基ETF放量50% 连续14天净流入",
-      "url": "https://finance.eastmoney.com/a/202612233962137794.html",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "A股三大指数收跌 成交额仅1.32万亿 银行与保险板块逆市上涨",
-      "url": "https://finance.eastmoney.com/a/202612233962261155.html",
+      "source": "Yicai",
+      "title": "从“垫底”逆袭为领涨龙头，消费板块全靠“类红利”属性支撑？作为后周期微观慢变量，消费需要循序渐进通过‘就业-收入-边际-消费倾向’进行传导。  44分钟前",
+      "url": "https://www.yicai.com/news/103503978.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "source": "Yicai",
+      "title": "锚定累计和连续持股时间，构建梯度差异化分红制度只奖励速度、不奖励等待的市场，养不出真正的耐心资本。  2小时前",
+      "url": "https://www.yicai.com/news/103503815.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中信证券：美国科技管制持续强化，国产自主进程有望加速",
-      "url": "https://finance.eastmoney.com/a/202612233962547243.html",
+      "source": "Yicai",
+      "title": "“生态协同”还是“题材合作”？上市公司要学会把真话讲给市场  2小时前",
+      "url": "https://www.yicai.com/news/103503803.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "中金公司缪延亮：AI的竞争也是资本市场的竞争",
-      "url": "https://finance.eastmoney.com/a/202612233962524323.html",
+      "source": "Yicai",
+      "title": "紧盯节令、网红食品，严查虚假宣传！事关食品安全最新部署加强对食品生产企业、批发市场、销售连锁企业、大型电商平台的监管。  3小时前",
+      "url": "https://www.yicai.com/news/103503631.html",
       "time": ""
     },
     {
-      "source": "Eastmoney News",
-      "title": "深交所：凝聚共识、汇聚合力 全力维护市场平稳运行",
-      "url": "https://finance.eastmoney.com/a/202612233962483387.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "美国11月核心PCE价格指数环比增长0.2% 符合市场预期",
-      "url": "https://finance.eastmoney.com/a/202612233962551176.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "source": "Yicai",
+      "title": "沪市公司积极响应稳市部署，以真金白银提振市场信心龙头大额分红领跑，近600亿元红包加速到账。  4小时前",
+      "url": "https://www.yicai.com/news/103503627.html",
       "time": ""
     }
   ]
