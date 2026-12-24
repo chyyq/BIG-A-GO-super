@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-24T15:49:09.952901+08:00",
+    "generatedAt": "2026-12-24T15:50:18.309581+08:00",
     "tradingDate": "2026-12-24",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -41,7 +41,7 @@
       "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 42.63
+    "runtimeSeconds": 36.33
   },
   "market": {
     "recommendationCount": 0,
@@ -138,7 +138,7 @@
       "price": 1853.38,
       "pct": 5.76,
       "amount": 61045699732.0,
-      "turnover": 4.85,
+      "turnover": 4.81,
       "open": 1762.02,
       "preClose": 1752.44,
       "mainNet": 3486560768.0,
@@ -190,7 +190,7 @@
       "price": 1578.0,
       "pct": 3.87,
       "amount": 183484872422.0,
-      "turnover": 2.88,
+      "turnover": 2.89,
       "open": 1526.65,
       "preClose": 1519.18,
       "mainNet": 9100999424.0,
@@ -241,7 +241,7 @@
       "price": 455.88,
       "pct": 4.75,
       "amount": 5824693623.0,
-      "turnover": 4.76,
+      "turnover": 16.74,
       "open": 446.78,
       "preClose": 435.2,
       "mainNet": -716422944.0,
@@ -266,7 +266,7 @@
       "price": 81801.28,
       "pct": 5.73,
       "amount": 2869246319.0,
-      "turnover": 6.97,
+      "turnover": 34.83,
       "open": 80337.74,
       "preClose": 77371.21,
       "mainNet": -200621456.0,
@@ -399,6 +399,42 @@
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "A股市值年终洗牌：长鑫科技空降、银行军团扩容、宁王跌出前十",
+      "url": "https://finance.eastmoney.com/a/202612243962881088.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "A股三大指数收涨 成交额仅1.2万亿 机器人板块大涨",
+      "url": "https://finance.eastmoney.com/a/202612243963314698.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全国住房城乡建设工作会议：努力稳住房地产市场 完善住房需求支持政策",
+      "url": "https://finance.eastmoney.com/a/202612243963226785.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
@@ -408,36 +444,6 @@
       "source": "Yicai",
       "title": "收盘｜沪指涨0.14% 机器人产业链领涨沪深两市成交额1.2万亿，刷新年内新低，较上一个交易日缩量1127亿。  5分钟前",
       "url": "https://www.yicai.com/news/103505246.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "连板股追踪丨A股今日共66只个股涨停 这只机器人概念股3连板网络安全概念股东信和平、恒宝股份2连板。一图速览今日连板股&gt;&gt;  14分钟前",
-      "url": "https://www.yicai.com/news/103505328.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "姚洋：中国企业创新进入新周期，科技原始创新需要更完备的资本市场  3小时前",
-      "url": "https://www.yicai.com/news/103504965.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "A股成长企业共议高质量增长路径，多元增长如何托举长期价值  3小时前",
-      "url": "https://www.yicai.com/news/103504960.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "A股四大指数开盘多数上涨，通信设备、网络安全等板块表现活跃市场逾3200股上涨。  6小时前",
-      "url": "https://www.yicai.com/news/103504512.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "芯片股反攻，道指重回50000点！英伟达涨超4%，稀土板块上演过山车，金银V型反转，特朗普发声原油重挫3%道指重回50000点。  8小时前",
-      "url": "https://www.yicai.com/news/103504217.html",
       "time": ""
     }
   ]
