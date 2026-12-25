@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-25T20:41:21.010508+08:00",
+    "generatedAt": "2026-12-25T21:31:08.195193+08:00",
     "tradingDate": "2026-12-25",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -37,7 +37,7 @@
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 46.02
+    "runtimeSeconds": 41.42
   },
   "market": {
     "recommendationCount": 0,
@@ -402,14 +402,14 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "科技歇脚、红利接棒 银行板块迎来定价重估(附股)",
-      "url": "https://finance.eastmoney.com/a/202612253964231714.html",
+      "title": "央行：维护金融市场稳定运行 完善资本市场稳市机制 提供充足流动性保障",
+      "url": "https://finance.eastmoney.com/a/202612253964423277.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "央行：维护金融市场稳定运行 完善资本市场稳市机制 提供充足流动性保障",
-      "url": "https://finance.eastmoney.com/a/202612253964423277.html",
+      "title": "科技歇脚、红利接棒 银行板块迎来定价重估(附股)",
+      "url": "https://finance.eastmoney.com/a/202612253964231714.html",
       "time": ""
     },
     {
@@ -422,6 +422,12 @@
       "source": "Eastmoney News",
       "title": "谁拿了大结果？谁最烧心？速览2026年A股表现",
       "url": "https://topic.eastmoney.com/detail/zbscpd2026.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "【新华解读】加强资信评级机构备案管理 助力多层次债券市场建设",
+      "url": "https://finance.eastmoney.com/a/202612253964572155.html",
       "time": ""
     }
   ]
