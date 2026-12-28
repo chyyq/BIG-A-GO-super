@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-28T16:21:45.633871+08:00",
+    "generatedAt": "2026-12-28T16:37:06.047480+08:00",
     "tradingDate": "2026-12-28",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,8 +12,8 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2delay.eastmoney.com/api/qt/clist/get?pn=1&pz=50&po=1&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=b%3ABK1630%2Bf%3A%2150&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
-        "note": "OK"
+        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
+        "note": "Quote snapshot and daily K-line history OK"
       },
       {
         "name": "Eastmoney News",
@@ -24,46 +24,33 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
-      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 67.35
+    "runtimeSeconds": 35.27
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 1,
+    "qualifiedBoardCount": 4,
     "monitor": {
-      "emotionScore": 54,
-      "marketGateScore": 1,
+      "emotionScore": 64,
+      "marketGateScore": 3,
       "marketGatePassed": false,
       "hardVeto": true,
       "riskLevel": "RISK_OFF",
+      "dailyStress": true,
+      "emergencyVeto": true,
       "fiveDayTrend": {
         "available": true,
         "level": "FALLING",
@@ -98,16 +85,47 @@
             "ma5Rising": false,
             "closeAboveMa5": false
           }
-        },
-        "cached": true
+        }
       },
-      "limitUpCount": null,
-      "limitDownCount": null,
-      "brokenBoardRate": null,
-      "note": "Market monitor fell back to board strength."
+      "limitUpCount": 60,
+      "limitDownCount": 63,
+      "bigDownCount": 98,
+      "limitTouchCount": 68,
+      "brokenBoardCount": 8,
+      "brokenBoardRate": 0.118,
+      "breadthSampleSize": 200,
+      "breadthMethod": "top-100 plus bottom-100 movers",
+      "topBoardPct": 5.13,
+      "note": "Five-day index trend controls normal closure; a single weak day becomes CAUTION unless emergency stress is reached."
     }
   },
   "boards": [
+    {
+      "code": "BK1592",
+      "name": "通信线缆及配套",
+      "kind": "Industry board",
+      "price": 16094.32,
+      "pct": 5.13,
+      "amount": 12580895083.0,
+      "turnover": 4.07,
+      "open": 15312.09,
+      "preClose": 15308.36,
+      "mainNet": 1772914752.0,
+      "rank": 1,
+      "passed": 4,
+      "qualified": true,
+      "score": 83.25,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Board amount expands at least 1.30x",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 3,
+      "bigUpCount": 5
+    },
     {
       "code": "BK1630",
       "name": "昨日首板",
@@ -115,7 +133,7 @@
       "price": 17418.42,
       "pct": 3.9,
       "amount": 19126611449.0,
-      "turnover": 16.66,
+      "turnover": 6.03,
       "open": 16907.04,
       "preClose": 16765.29,
       "mainNet": -379018240.0,
@@ -133,6 +151,83 @@
       "amountRatio": 1.93,
       "limitUpCount": 5,
       "bigUpCount": 7
+    },
+    {
+      "code": "BK1395",
+      "name": "机床工具",
+      "kind": "Industry board",
+      "price": 1829.01,
+      "pct": 2.56,
+      "amount": 9549157284.0,
+      "turnover": 6.64,
+      "open": 1767.66,
+      "preClose": 1783.3,
+      "mainNet": 559256464.0,
+      "rank": 6,
+      "passed": 4,
+      "qualified": true,
+      "score": 81.5,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Board amount expands at least 1.30x",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 2,
+      "bigUpCount": 4
+    },
+    {
+      "code": "BK1660",
+      "name": "光纤概念",
+      "kind": "Concept board",
+      "price": 804.65,
+      "pct": 1.93,
+      "amount": 69119849914.0,
+      "turnover": 1.36,
+      "open": 786.39,
+      "preClose": 789.38,
+      "mainNet": 2665530624.0,
+      "rank": 10,
+      "passed": 4,
+      "qualified": true,
+      "score": 80.1,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Board amount expands at least 1.30x",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 5,
+      "bigUpCount": 13
+    },
+    {
+      "code": "BK1401",
+      "name": "纺织服装设备",
+      "kind": "Industry board",
+      "price": 2835.96,
+      "pct": 2.58,
+      "amount": 1672647489.0,
+      "turnover": 3.01,
+      "open": 2748.61,
+      "preClose": 2764.6,
+      "mainNet": 100873248.0,
+      "rank": 5,
+      "passed": 3,
+      "qualified": false,
+      "score": 65.45,
+      "criteria": [
+        "[SectorGate] Tail rank remains top-15 positive",
+        "[SectorGate] Limit-up ladder or 5%+ cohort exists",
+        "[SectorGate] Leaders have follow-through support"
+      ],
+      "continuous": false,
+      "amountRatio": null,
+      "limitUpCount": 2,
+      "bigUpCount": 3
     },
     {
       "code": "BK1515",
@@ -156,78 +251,6 @@
       ],
       "continuous": true,
       "amountRatio": 1.85,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1592",
-      "name": "通信线缆及配套",
-      "kind": "Industry board",
-      "price": 16094.32,
-      "pct": 5.13,
-      "amount": 12580895083.0,
-      "turnover": 4.07,
-      "open": 15312.09,
-      "preClose": 15308.36,
-      "mainNet": 1772914752.0,
-      "rank": 1,
-      "passed": 2,
-      "qualified": false,
-      "score": 50.45,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1395",
-      "name": "机床工具",
-      "kind": "Industry board",
-      "price": 1829.01,
-      "pct": 2.56,
-      "amount": 9549157284.0,
-      "turnover": 6.64,
-      "open": 1767.66,
-      "preClose": 1783.3,
-      "mainNet": 559256464.0,
-      "rank": 6,
-      "passed": 2,
-      "qualified": false,
-      "score": 48.7,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1660",
-      "name": "光纤概念",
-      "kind": "Concept board",
-      "price": 804.65,
-      "pct": 1.93,
-      "amount": 69119849914.0,
-      "turnover": 1.36,
-      "open": 786.39,
-      "preClose": 789.38,
-      "mainNet": 2665530624.0,
-      "rank": 10,
-      "passed": 2,
-      "qualified": false,
-      "score": 47.3,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive",
-        "[SectorGate] Board amount expands at least 1.30x"
-      ],
-      "continuous": false,
-      "amountRatio": null,
       "limitUpCount": 0,
       "bigUpCount": 0
     },
@@ -293,8 +316,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 2
     },
     {
       "code": "BK1462",
@@ -316,31 +339,8 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
-    },
-    {
-      "code": "BK1401",
-      "name": "纺织服装设备",
-      "kind": "Industry board",
-      "price": 2835.96,
-      "pct": 2.58,
-      "amount": 1672647489.0,
-      "turnover": 3.01,
-      "open": 2748.61,
-      "preClose": 2764.6,
-      "mainNet": 100873248.0,
-      "rank": 5,
-      "passed": 1,
-      "qualified": false,
-      "score": 32.65,
-      "criteria": [
-        "[SectorGate] Tail rank remains top-15 positive"
-      ],
-      "continuous": false,
-      "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 1
     },
     {
       "code": "BK1487",
@@ -363,7 +363,7 @@
       "continuous": false,
       "amountRatio": null,
       "limitUpCount": 0,
-      "bigUpCount": 0
+      "bigUpCount": 1
     },
     {
       "code": "BK0546",
@@ -385,40 +385,52 @@
       ],
       "continuous": false,
       "amountRatio": null,
-      "limitUpCount": 0,
-      "bigUpCount": 0
+      "limitUpCount": 1,
+      "bigUpCount": 1
     }
   ],
   "recommendations": [],
   "news": [
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "A股三大指数涨跌不一 成交额不足1.2万亿 光纤概念涨幅居前",
+      "url": "https://finance.eastmoney.com/a/202612283965565365.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "连板股追踪丨A股今日共54只个股涨停 这只数据安全股3连板量子科技板块浙江东方2连板。一图速览今日连板股&gt;&gt;  24分钟前",
-      "url": "https://www.yicai.com/news/103509752.html",
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "收盘｜沪指跌0.11% 铜缆高速连接概念活跃沪深两市成交额1.13万亿，较上一个交易日缩量919亿。  58分钟前",
-      "url": "https://www.yicai.com/news/103509674.html",
+      "source": "Eastmoney News",
+      "title": "谁拿了大结果？谁最烧心？速览2026年A股表现",
+      "url": "https://topic.eastmoney.com/detail/zbscpd2026.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "广发证券连续六年助力黄埔马拉松 长期主义融入财富管理实践  1小时前",
-      "url": "https://www.yicai.com/news/103509630.html",
+      "source": "Eastmoney News",
+      "title": "杨德龙：多部门发声完善资本市场稳市机制 利好频出利于提振信心",
+      "url": "https://finance.eastmoney.com/a/202612283965617982.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "SK海力士抢跑HBM4E量产，但HBM市场格局或将生变这是一场涉及产能、先进制程、客户争夺的竞争。  4小时前",
-      "url": "https://www.yicai.com/news/103509340.html",
+      "source": "Eastmoney News",
+      "title": "华商基金张晓：全球流动性转松，关注黄金与医药板块",
+      "url": "https://finance.eastmoney.com/a/202612283965584523.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "银企直连高危漏洞成攻击对象！多家银行发布资金安全风险提示 部分国有大行近期开展排查",
+      "url": "https://finance.eastmoney.com/a/202612283965508127.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
       "time": ""
     }
   ]
