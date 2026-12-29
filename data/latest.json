@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-29T23:17:42.906026+08:00",
+    "generatedAt": "2026-12-29T23:21:55.746293+08:00",
     "tradingDate": "2026-12-29",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -25,7 +25,7 @@
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "note": "Optional news source skipped; quote data is unaffected."
       },
       {
         "name": "Yicai",
@@ -35,9 +35,10 @@
       }
     ],
     "errors": [
-      "Market monitor is RISK_OFF; no new buy recommendation generated."
+      "Market monitor is RISK_OFF; no new buy recommendation generated.",
+      "10jqka news skipped: <urlopen error _ssl.c:1001: The handshake operation timed out>"
     ],
-    "runtimeSeconds": 65.89
+    "runtimeSeconds": 52.81
   },
   "market": {
     "recommendationCount": 0,
@@ -402,6 +403,42 @@
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "深交所发布创业板股票做市交易业务规则及配套业务指南",
+      "url": "https://finance.eastmoney.com/a/202612293966856957.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪指小幅收涨 三市成交额不足1.2万亿 网络安全概念掀涨停潮",
+      "url": "https://finance.eastmoney.com/a/202612293966728728.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "美股三大指数涨跌不一 稀土板块走强 金龙指数跌超2%",
+      "url": "https://finance.eastmoney.com/a/202612293967174593.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
@@ -411,18 +448,6 @@
       "source": "Yicai",
       "title": "“假降解”该退场了，可降解塑料袋新国标2027年起实施将标识纳入降解性能要求，以解决此前“假降解”产品充斥市场等问题。  1小时前",
       "url": "https://www.yicai.com/news/103512432.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "央行长短工具齐发 ，护资金面平稳跨年央行仍将延续中长期工具灵活调控、短端适时补位的操作思路。  2小时前",
-      "url": "https://www.yicai.com/news/103512331.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "长债“高票息”失灵，美债六年五度跑输现金2026年美债市场呈现期限越长、价格承受压力越大的分化格局。  2小时前",
-      "url": "https://www.yicai.com/news/103512328.html",
       "time": ""
     }
   ]
