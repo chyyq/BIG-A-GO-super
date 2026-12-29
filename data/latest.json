@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-29T16:44:46.787340+08:00",
+    "generatedAt": "2026-12-29T16:47:35.719840+08:00",
     "tradingDate": "2026-12-29",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -37,7 +37,7 @@
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 72.71
+    "runtimeSeconds": 55.46
   },
   "market": {
     "recommendationCount": 0,
@@ -133,7 +133,7 @@
       "price": 992.52,
       "pct": 5.99,
       "amount": 57022746734.0,
-      "turnover": 4.91,
+      "turnover": 5.03,
       "open": 927.46,
       "preClose": 936.39,
       "mainNet": 4447748864.0,
@@ -185,7 +185,7 @@
       "price": 4451.54,
       "pct": 5.54,
       "amount": 106980848628.0,
-      "turnover": 3.69,
+      "turnover": 3.73,
       "open": 4192.36,
       "preClose": 4217.77,
       "mainNet": 6567607552.0,
@@ -382,7 +382,7 @@
       "price": 80090.24,
       "pct": 5.73,
       "amount": 2980384279.0,
-      "turnover": 19.11,
+      "turnover": 29.41,
       "open": 74977.22,
       "preClose": 75750.56,
       "mainNet": 126080432.0,
@@ -401,30 +401,6 @@
   ],
   "recommendations": [],
   "news": [
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "沪指小幅收涨 三市成交额不足1.2万亿 网络安全概念掀涨停潮",
-      "url": "https://finance.eastmoney.com/a/202612293966728728.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
-      "time": ""
-    },
     {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
