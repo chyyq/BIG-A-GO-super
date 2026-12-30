@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-30T21:03:56.861953+08:00",
+    "generatedAt": "2026-12-30T21:08:02.364716+08:00",
     "tradingDate": "2026-12-30",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -37,7 +37,7 @@
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 43.87
+    "runtimeSeconds": 35.67
   },
   "market": {
     "recommendationCount": 0,
