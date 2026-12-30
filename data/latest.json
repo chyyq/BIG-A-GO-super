@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-30T16:35:19.887639+08:00",
+    "generatedAt": "2026-12-30T21:03:56.861953+08:00",
     "tradingDate": "2026-12-30",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -37,7 +37,7 @@
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 39.53
+    "runtimeSeconds": 43.87
   },
   "market": {
     "recommendationCount": 0,
@@ -388,8 +388,14 @@
   "news": [
     {
       "source": "Eastmoney News",
-      "title": "深交所发布创业板股票做市交易业务规则及配套业务指南",
-      "url": "https://finance.eastmoney.com/a/202612293966856957.html",
+      "title": "“国家队”最新发声：坚定看好中国资本市场",
+      "url": "https://finance.eastmoney.com/a/202612303968112318.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前",
+      "url": "https://finance.eastmoney.com/a/202612303967931454.html",
       "time": ""
     },
     {
@@ -400,14 +406,8 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "申万宏源傅静涛：创业板做市商制度正式落地 增强创业板内在稳定性",
-      "url": "https://finance.eastmoney.com/a/202612303968004788.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前",
-      "url": "https://finance.eastmoney.com/a/202612303967931454.html",
+      "title": "中邮证券黄付生：创业板做市商制度重在强化市场内生稳定能力，长期有助于提升创业板运行质效",
+      "url": "https://finance.eastmoney.com/a/202612303968238237.html",
       "time": ""
     },
     {
@@ -426,12 +426,6 @@
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "网约车市场治理如何兼顾效率与公平兼顾乘客出行可及、司机劳动保障、平台经营边界、稀缺资源收益不被少数主体独占等。  19分钟前",
-      "url": "https://www.yicai.com/news/103513768.html",
       "time": ""
     }
   ]
