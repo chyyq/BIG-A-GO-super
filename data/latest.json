@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-30T22:36:15.885579+08:00",
+    "generatedAt": "2026-12-30T22:39:23.203118+08:00",
     "tradingDate": "2026-12-30",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -24,20 +24,20 @@
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "url": "https://www.10jqka.com.cn/",
+        "note": "Optional news/reference source"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/news/",
-        "note": "Optional news source OK"
+        "url": "https://www.yicai.com/",
+        "note": "Optional news/reference source"
       }
     ],
     "errors": [
       "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 44.87
+    "runtimeSeconds": 41.24
   },
   "market": {
     "recommendationCount": 0,
@@ -387,15 +387,45 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "source": "Eastmoney News",
+      "title": "“国家队”最新发声：坚定看好中国资本市场",
+      "url": "https://finance.eastmoney.com/a/202612303968112318.html",
       "time": ""
     },
     {
-      "source": "Yicai",
-      "title": "31省A股市值年度盘点：16省破万亿，北京居首、上海科创板第一红利板块市值的增长使得北京的市值，下半年逆势增长。  2小时前",
-      "url": "https://www.yicai.com/news/103514162.html",
+      "source": "Eastmoney News",
+      "title": "沪指收盘涨0.59% 小金属与航运港口板块涨幅居前",
+      "url": "https://finance.eastmoney.com/a/202612303967931454.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "大成基金：主动管理赋能ETF创新 以透明与专业助力资本市场发展",
+      "url": "https://finance.eastmoney.com/a/202612303968369078.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "当AI黑手来敲门｜千元算力成本撬动亿元资金，AI可以防住AI吗？",
+      "url": "https://finance.eastmoney.com/a/202612303968328511.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "美股三大指数涨跌不一 网络安全板块走强 国际原油价格下挫",
+      "url": "https://finance.eastmoney.com/a/202612303968397772.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
       "time": ""
     }
   ]
