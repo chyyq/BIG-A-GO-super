@@ -1,48 +1,48 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-30T22:43:43.295925+08:00",
-    "tradingDate": "2026-12-30",
-    "mode": "cached-fallback",
+    "generatedAt": "2026-12-31T03:12:33.098558+08:00",
+    "tradingDate": "2026-12-31",
+    "mode": "fast-snapshot",
+    "activeStrategies": [],
+    "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
     "recommendationsRetained": false,
     "sourceHealth": [
       {
-        "name": "Historical cache",
-        "ok": true,
-        "url": "data/latest.json",
-        "note": "External sources failed; kept the last successful snapshot."
-      },
-      {
         "name": "Eastmoney",
         "ok": true,
         "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Previous successful source status retained during fallback."
+        "note": "Quote snapshot and daily K-line history OK"
+      },
+      {
+        "name": "Eastmoney News",
+        "ok": true,
+        "url": "https://finance.eastmoney.com/a/cjjsp.html",
+        "note": "Optional news source OK"
       },
       {
         "name": "10jqka",
         "ok": true,
-        "url": "https://www.10jqka.com.cn/",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://stock.10jqka.com.cn/",
+        "note": "Optional news source OK"
       },
       {
         "name": "Yicai",
         "ok": true,
-        "url": "https://www.yicai.com/",
-        "note": "Previous successful source status retained during fallback."
+        "url": "https://www.yicai.com/news/",
+        "note": "Optional news source OK"
       }
     ],
     "errors": [
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response",
-      "Eastmoney clist failed: Remote end closed connection without response"
+      "Market monitor is RISK_OFF; no new buy recommendation generated."
     ],
-    "runtimeSeconds": 35.14
+    "runtimeSeconds": 34.83
   },
   "market": {
     "recommendationCount": 0,
     "watchOnlyCount": 0,
-    "qualifiedBoardCount": 12,
+    "qualifiedBoardCount": 2,
     "monitor": {
       "emotionScore": 64,
       "marketGateScore": 3,
@@ -55,33 +55,33 @@
         "available": true,
         "level": "STABLE",
         "gatePassed": true,
-        "score": 3,
-        "averageReturnPct": -0.79,
-        "averagePositiveDays": 2.0,
-        "risingIndexCount": 0,
+        "score": 4,
+        "averageReturnPct": -0.73,
+        "averagePositiveDays": 3.0,
+        "risingIndexCount": 1,
         "aboveMa5IndexCount": 2,
         "indexes": {
           "shanghai": {
             "available": true,
             "sampleCount": 5,
-            "from": "2026-12-23",
-            "to": "2026-12-29",
-            "returnPct": -0.45,
-            "positiveDays": 2,
-            "ma5": 3567.25,
-            "previousMa5": 3575.36,
-            "ma5Rising": false,
+            "from": "2026-12-24",
+            "to": "2026-12-30",
+            "returnPct": -0.0,
+            "positiveDays": 3,
+            "ma5": 3568.24,
+            "previousMa5": 3567.25,
+            "ma5Rising": true,
             "closeAboveMa5": true
           },
           "shenzhen": {
             "available": true,
             "sampleCount": 5,
-            "from": "2026-12-23",
-            "to": "2026-12-29",
-            "returnPct": -1.14,
-            "positiveDays": 2,
-            "ma5": 10363.62,
-            "previousMa5": 10424.33,
+            "from": "2026-12-24",
+            "to": "2026-12-30",
+            "returnPct": -1.47,
+            "positiveDays": 3,
+            "ma5": 10341.0,
+            "previousMa5": 10363.62,
             "ma5Rising": false,
             "closeAboveMa5": true
           }
@@ -406,19 +406,7 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "大成基金：主动管理赋能ETF创新 以透明与专业助力资本市场发展",
-      "url": "https://finance.eastmoney.com/a/202612303968369078.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "当AI黑手来敲门｜千元算力成本撬动亿元资金，AI可以防住AI吗？",
-      "url": "https://finance.eastmoney.com/a/202612303968328511.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "美股三大指数涨跌不一 网络安全板块走强 国际原油价格下挫",
+      "title": "美股三大指数集体下跌 网络安全板块逆势走强 国际原油价格下挫",
       "url": "https://finance.eastmoney.com/a/202612303968397772.html",
       "time": ""
     },
@@ -426,6 +414,18 @@
       "source": "Eastmoney News",
       "title": "东方财富证券开户",
       "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     }
   ]
