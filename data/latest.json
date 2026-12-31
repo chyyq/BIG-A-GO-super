@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-31T22:18:17.681469+08:00",
+    "generatedAt": "2026-12-31T22:32:43.935103+08:00",
     "tradingDate": "2026-12-31",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,8 +12,8 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Quote snapshot and daily K-line history OK"
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "note": "OK"
       },
       {
         "name": "Eastmoney News",
@@ -25,7 +25,7 @@
         "name": "10jqka",
         "ok": true,
         "url": "https://stock.10jqka.com.cn/",
-        "note": "Optional news source OK"
+        "note": "Optional news source skipped; quote data is unaffected."
       },
       {
         "name": "Yicai",
@@ -34,8 +34,14 @@
         "note": "Optional news source OK"
       }
     ],
-    "errors": [],
-    "runtimeSeconds": 49.19
+    "errors": [
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "10jqka news skipped: HTTP 403"
+    ],
+    "runtimeSeconds": 53.49
   },
   "market": {
     "recommendationCount": 0,
@@ -83,7 +89,8 @@
             "ma5Rising": false,
             "closeAboveMa5": true
           }
-        }
+        },
+        "cached": true
       },
       "limitUpCount": 56,
       "limitDownCount": 41,
@@ -404,51 +411,27 @@
   "recommendations": [],
   "news": [
     {
-      "source": "Eastmoney News",
-      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单)",
-      "url": "https://finance.eastmoney.com/a/202612313969033674.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "A股2026年收官！三大指数今日集体收涨 全市场超4700股飘红",
-      "url": "https://finance.eastmoney.com/a/202612313969147062.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
-      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "“国家队”发声：坚定看好中国资本市场",
-      "url": "https://topic.eastmoney.com/detail/gjdjdkhzbsc.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "2026收官！A股先扬后抑 全年40只股翻倍",
-      "url": "https://finance.eastmoney.com/a/202612313969222119.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券开户",
-      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
-      "title": "东方财富证券交易",
-      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "source": "Yicai",
+      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
+      "url": "https://www.yicai.com/topic/102892546/",
       "time": ""
     },
     {
       "source": "Yicai",
-      "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
-      "url": "https://www.yicai.com/topic/102892546/",
+      "title": "如何破解供应链金融痛点？国有大行加速AI应用落地如何通过AI打通物流、商流、资金流、信息流？  45分钟前",
+      "url": "https://www.yicai.com/news/103516104.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化智能化能力正在成为衡量煤矿企业竞争力的核心标尺。  1小时前",
+      "url": "https://www.yicai.com/news/103515790.html",
+      "time": ""
+    },
+    {
+      "source": "Yicai",
+      "title": "蔚来ES9完成第5万辆新车交付，博世智能驾控中国区销售额首破百亿｜一周车闻自主品牌在50万元级市场酣战持续。  3小时前",
+      "url": "https://www.yicai.com/news/103515919.html",
       "time": ""
     }
   ]
