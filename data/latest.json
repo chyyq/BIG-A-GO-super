@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-31T21:27:42.580712+08:00",
+    "generatedAt": "2026-12-31T21:30:57.536278+08:00",
     "tradingDate": "2026-12-31",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 46.02
+    "runtimeSeconds": 40.19
   },
   "market": {
     "recommendationCount": 0,
@@ -235,7 +235,7 @@
       "price": 4757.74,
       "pct": 7.72,
       "amount": 135581593742.0,
-      "turnover": 4.53,
+      "turnover": 4.54,
       "open": 4465.0,
       "preClose": 4416.72,
       "mainNet": 10103012864.0,
@@ -404,27 +404,51 @@
   "recommendations": [],
   "news": [
     {
+      "source": "Eastmoney News",
+      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单)",
+      "url": "https://finance.eastmoney.com/a/202612313969033674.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "A股2026年收官！三大指数今日集体收涨 全市场超4700股飘红",
+      "url": "https://finance.eastmoney.com/a/202612313969147062.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "全球资产配置入门，港股通投资必备认知：为什么不能照搬A股思路？｜对话香港交易所Elena × 望京博格",
+      "url": "https://finance.eastmoney.com/a/202610233906672760.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "“国家队”发声：坚定看好中国资本市场",
+      "url": "https://topic.eastmoney.com/detail/gjdjdkhzbsc.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "2026收官！A股先扬后抑 全年40只股翻倍",
+      "url": "https://finance.eastmoney.com/a/202612313969222119.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券开户",
+      "url": "https://acttg.eastmoney.com/pub/web_kh_dcsy_dbtkwzl_01_01_01_0",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "东方财富证券交易",
+      "url": "https://acttg.eastmoney.com/pub/pctg_hskh_act_dfcfzqjy_01_01_01_0",
+      "time": ""
+    },
+    {
       "source": "Yicai",
       "title": "公告臻选｜捕捉每日公告中的“黄金机会”告别信息过载，把握市场先机，捕捉每天公告中的“黄金机会”。  2025-11-03 14:49",
       "url": "https://www.yicai.com/topic/102892546/",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化智能化能力正在成为衡量煤矿企业竞争力的核心标尺。  32分钟前",
-      "url": "https://www.yicai.com/news/103515790.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "蔚来ES9完成第5万辆新车交付，博世智能驾控中国区销售额首破百亿｜一周车闻自主品牌在50万元级市场酣战持续。  2小时前",
-      "url": "https://www.yicai.com/news/103515919.html",
-      "time": ""
-    },
-    {
-      "source": "Yicai",
-      "title": "晓数点｜一图回顾2026年A股大事记第一财经带你回顾2026年那些刷屏的A股大事记&gt;&gt;  3小时前",
-      "url": "https://www.yicai.com/news/103515761.html",
       "time": ""
     }
   ]
