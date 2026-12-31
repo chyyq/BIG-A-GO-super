@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-31T22:47:20.516196+08:00",
+    "generatedAt": "2026-12-31T22:51:01.375362+08:00",
     "tradingDate": "2026-12-31",
     "mode": "cached-fallback",
     "recommendationGeneratedAt": null,
@@ -37,7 +37,7 @@
       "Eastmoney clist failed: Remote end closed connection without response",
       "Eastmoney clist failed: Remote end closed connection without response"
     ],
-    "runtimeSeconds": 26.6
+    "runtimeSeconds": 24.96
   },
   "market": {
     "recommendationCount": 0,
