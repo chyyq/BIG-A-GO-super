@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2026-12-31T21:23:50.044632+08:00",
+    "generatedAt": "2026-12-31T21:27:42.580712+08:00",
     "tradingDate": "2026-12-31",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 45.82
+    "runtimeSeconds": 46.02
   },
   "market": {
     "recommendationCount": 0,
@@ -411,7 +411,7 @@
     },
     {
       "source": "Yicai",
-      "title": "百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化智能化能力正在成为衡量煤矿企业竞争力的核心标尺。  27分钟前",
+      "title": "百亿级智慧矿山市场迎升级路线，智能化能力或加速煤企分化智能化能力正在成为衡量煤矿企业竞争力的核心标尺。  32分钟前",
       "url": "https://www.yicai.com/news/103515790.html",
       "time": ""
     },
