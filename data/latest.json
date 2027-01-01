@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2027-01-01T16:49:23.851493+08:00",
+    "generatedAt": "2027-01-01T16:52:25.012992+08:00",
     "tradingDate": "2027-01-01",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 44.39
+    "runtimeSeconds": 43.25
   },
   "market": {
     "recommendationCount": 0,
@@ -443,6 +443,12 @@
       "source": "Eastmoney News",
       "title": "2027年资本市场：关注“预期差”",
       "url": "https://finance.eastmoney.com/a/202701013969842425.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "2027年A股市场展望",
+      "url": "https://finance.eastmoney.com/a/202701013969851597.html",
       "time": ""
     }
   ]
