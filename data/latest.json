@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2027-01-01T16:52:25.012992+08:00",
+    "generatedAt": "2027-01-01T21:53:32.258529+08:00",
     "tradingDate": "2027-01-01",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -12,8 +12,8 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Quote snapshot and daily K-line history OK"
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "note": "OK"
       },
       {
         "name": "Eastmoney News",
@@ -34,8 +34,13 @@
         "note": "Optional news/reference source"
       }
     ],
-    "errors": [],
-    "runtimeSeconds": 43.25
+    "errors": [
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
+    ],
+    "runtimeSeconds": 45.57
   },
   "market": {
     "recommendationCount": 0,
@@ -83,7 +88,8 @@
             "ma5Rising": true,
             "closeAboveMa5": true
           }
-        }
+        },
+        "cached": true
       },
       "limitUpCount": 56,
       "limitDownCount": 41,
@@ -235,7 +241,7 @@
       "price": 4757.74,
       "pct": 7.72,
       "amount": 135581593742.0,
-      "turnover": 4.53,
+      "turnover": 4.54,
       "open": 4465.0,
       "preClose": 4416.72,
       "mainNet": 10103012864.0,
@@ -411,20 +417,20 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "中国证监会发布《证券市场先行赔付指导意见》",
-      "url": "https://finance.eastmoney.com/a/202612313969325318.html",
-      "time": ""
-    },
-    {
-      "source": "Eastmoney News",
       "title": "全球市场：美股连续第四年上涨 黄金创13年来最大年跌幅 国际油价年涨逾40%",
       "url": "https://finance.eastmoney.com/a/202701013969613635.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "证监会就金通灵、美尚生态、锦州港证券虚假陈述诉讼案件答记者问",
-      "url": "https://finance.eastmoney.com/a/202612313969409579.html",
+      "title": "“几百万资金抢一手”模式退场 北交所打新迈入市值配售新阶段！业内：将引入百亿级增量资金",
+      "url": "https://finance.eastmoney.com/a/202701013969826539.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "新年首日 哪个板块高胜率？1月金股揭晓！",
+      "url": "https://finance.eastmoney.com/a/202701013969786494.html",
       "time": ""
     },
     {
@@ -441,14 +447,14 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "2027年资本市场：关注“预期差”",
-      "url": "https://finance.eastmoney.com/a/202701013969842425.html",
+      "title": "2027年，公募眼中的A股关键词来了！",
+      "url": "https://finance.eastmoney.com/a/202701013969878531.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "2027年A股市场展望",
-      "url": "https://finance.eastmoney.com/a/202701013969851597.html",
+      "title": "汽车市场换挡，十大消费城市分化：重庆守住第一，这些城市选择换新战场",
+      "url": "https://finance.eastmoney.com/a/202701013969867729.html",
       "time": ""
     }
   ]
