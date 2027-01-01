@@ -1,7 +1,7 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2027-01-01T16:45:06.116007+08:00",
+    "generatedAt": "2027-01-01T16:49:23.851493+08:00",
     "tradingDate": "2027-01-01",
     "mode": "fast-snapshot",
     "activeStrategies": [],
@@ -35,7 +35,7 @@
       }
     ],
     "errors": [],
-    "runtimeSeconds": 37.04
+    "runtimeSeconds": 44.39
   },
   "market": {
     "recommendationCount": 0,
@@ -403,12 +403,6 @@
   ],
   "recommendations": [],
   "news": [
-    {
-      "source": "Eastmoney News",
-      "title": "2026收官！A股先扬后抑 全年40只股翻倍",
-      "url": "https://finance.eastmoney.com/a/202612313969222119.html",
-      "time": ""
-    },
     {
       "source": "Eastmoney News",
       "title": "重磅！2026年A股市场各大榜单出炉",
