@@ -1,9 +1,9 @@
 {
   "meta": {
     "schemaVersion": 4,
-    "generatedAt": "2027-01-01T05:40:43.135016+08:00",
+    "generatedAt": "2027-01-01T16:34:15.282025+08:00",
     "tradingDate": "2027-01-01",
-    "mode": "overnight-reset",
+    "mode": "fast-snapshot",
     "activeStrategies": [],
     "noRecommendationReason": "OUTSIDE_STRATEGY_WINDOW",
     "recommendationGeneratedAt": null,
@@ -12,8 +12,8 @@
       {
         "name": "Eastmoney",
         "ok": true,
-        "url": "https://push2his.eastmoney.com/api/qt/stock/kline/get?secid=0.399001&ut=bd1d9ddb04089700cf9c27f6f7426281&fields1=f1%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6&fields2=f51%2Cf52%2Cf53%2Cf54%2Cf55%2Cf56%2Cf57%2Cf58%2Cf59%2Cf60%2Cf61&klt=101&fqt=1&end=20500101&lmt=10",
-        "note": "Quote snapshot and daily K-line history OK"
+        "url": "https://push2.eastmoney.com/api/qt/clist/get?pn=1&pz=100&po=0&np=1&ut=bd1d9ddb04089700cf9c27f6f7426281&fltt=2&invt=2&fid=f3&fs=m%3A0%2Bt%3A6%2Cm%3A0%2Bt%3A80%2Cm%3A1%2Bt%3A2%2Cm%3A1%2Bt%3A23&fields=f12%2Cf13%2Cf14%2Cf2%2Cf3%2Cf4%2Cf5%2Cf6%2Cf7%2Cf8%2Cf10%2Cf15%2Cf16%2Cf17%2Cf18%2Cf20%2Cf21%2Cf62%2Cf66%2Cf100",
+        "note": "OK"
       },
       {
         "name": "Eastmoney News",
@@ -34,8 +34,13 @@
         "note": "Optional news/reference source"
       }
     ],
-    "errors": [],
-    "runtimeSeconds": 40.0
+    "errors": [
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shanghai Composite: Remote end closed connection without response",
+      "Eastmoney daily K skipped for Shenzhen Component: Remote end closed connection without response"
+    ],
+    "runtimeSeconds": 41.28
   },
   "market": {
     "recommendationCount": 0,
@@ -83,7 +88,8 @@
             "ma5Rising": true,
             "closeAboveMa5": true
           }
-        }
+        },
+        "cached": true
       },
       "limitUpCount": 56,
       "limitDownCount": 41,
@@ -110,18 +116,17 @@
       "preClose": 6871.2,
       "mainNet": 3907723008.0,
       "rank": 1,
-      "passed": 5,
+      "passed": 4,
       "qualified": true,
-      "score": 99.65,
+      "score": 83.25,
       "criteria": [
         "[SectorGate] Two-day top-10 or three-day top-20 continuity",
         "[SectorGate] Tail rank remains top-15 positive",
         "[SectorGate] Limit-up ladder or 5%+ cohort exists",
-        "[SectorGate] Board amount expands at least 1.30x",
         "[SectorGate] Leaders have follow-through support"
       ],
       "continuous": true,
-      "amountRatio": 1.33,
+      "amountRatio": 1.0,
       "limitUpCount": 15,
       "bigUpCount": 37
     },
@@ -412,20 +417,26 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "人形机器人走进家庭！量产交付提速 多股获杠杆资金抢筹(名单)",
-      "url": "https://finance.eastmoney.com/a/202612313969033674.html",
+      "title": "重磅！2026年A股市场各大榜单出炉",
+      "url": "https://finance.eastmoney.com/a/202701013969722574.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "特朗普签署法案禁止中国汽车进入美国市场 中方：强烈不满 坚决反对",
-      "url": "https://finance.eastmoney.com/a/202612313969149948.html",
+      "title": "中国证监会发布《证券市场先行赔付指导意见》",
+      "url": "https://finance.eastmoney.com/a/202612313969325318.html",
       "time": ""
     },
     {
       "source": "Eastmoney News",
-      "title": "A股2026年收官！三大指数今日集体收涨 全市场超4700股飘红",
-      "url": "https://finance.eastmoney.com/a/202612313969147062.html",
+      "title": "全球市场：美股连续第四年上涨 黄金创13年来最大年跌幅 国际油价年涨逾40%",
+      "url": "https://finance.eastmoney.com/a/202701013969613635.html",
+      "time": ""
+    },
+    {
+      "source": "Eastmoney News",
+      "title": "证监会就金通灵、美尚生态、锦州港证券虚假陈述诉讼案件答记者问",
+      "url": "https://finance.eastmoney.com/a/202612313969409579.html",
       "time": ""
     },
     {
@@ -442,8 +453,8 @@
     },
     {
       "source": "Eastmoney News",
-      "title": "从万福生科到晶华微，中国证券市场先行赔付制度“十年铸剑”",
-      "url": "https://finance.eastmoney.com/a/202612313969556763.html",
+      "title": "2027年资本市场：关注“预期差”",
+      "url": "https://finance.eastmoney.com/a/202701013969842425.html",
       "time": ""
     }
   ]
